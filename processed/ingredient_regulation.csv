@@ -1,0 +1,4 @@
+source_node_id,target_node_id,relationship_type,confidence,evidence_id,source_dataset
+fc12368e-61af-5293-84d7-27d661c1630b,94faa328-62c5-5b90-92e0-8a4c5d1ddece,REGULATED_BY,1.0,a832c623-f04f-57fc-bd16-7470caefc686,Codex GSFA
+2cc4cf56-c61f-5da3-be42-484efe133f3d,971f3002-b0ac-500a-8893-1590ab433786,REGULATED_BY,1.0,54d206f6-c9df-5ead-aace-cf5d9145d841,Codex GSFA
+f5b78a74-4f49-57f9-975b-ecbf389827d3,3cf011f4-21a4-5e1a-82ba-d18aa74c9f86,REGULATED_BY,1.0,c8f09d8b-fe82-52b9-b14f-ee300b8d4ace,Codex GSFA

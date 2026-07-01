@@ -1,0 +1,2 @@
+canonical_name,description,source_dataset,evidence_reference,version,timestamp,material,safety_status,id:ID,confidence_score:float,:LABEL
+Extrusion Flow Wrapper,Flexible laminate wrapper for food bars,Process Guidelines & Datasheets,f10d7166-23b6-5842-8b6e-8185c5c02848,1.0,2026-07-01T04:10:48Z,Plastic/Foil Laminate,Food Contact Grade,2fe56838-cd6a-5bea-a59b-5bdbd81d1b11,0.5,Packaging

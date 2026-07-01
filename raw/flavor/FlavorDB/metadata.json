@@ -1,0 +1,15 @@
+{
+  "dataset_name": "FlavorDB",
+  "source": "IIITD Cosylab (Pyrfume Data)",
+  "official_url": "https://cosylab.iiitd.edu.in/flavordb/",
+  "download_url": "https://cosylab.iiitd.edu.in/flavordb/entities_json",
+  "license": "CC BY-NC-SA 3.0",
+  "download_date": "2026-07-01T03:30:27Z",
+  "file_format": "JSON",
+  "number_of_records": 60,
+  "sample_size": "60 ingredients",
+  "local_path": "raw/flavor/FlavorDB/flavordb_sample.json",
+  "description": "Representative sample of flavor molecules and sensory descriptors (sweet, citrus, minty) per ingredient.",
+  "status": "SUCCESS",
+  "version": "2.0"
+}

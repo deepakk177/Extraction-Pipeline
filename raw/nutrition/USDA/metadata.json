@@ -1,0 +1,15 @@
+{
+  "dataset_name": "USDA FoodData Central",
+  "source": "USDA Agricultural Research Service",
+  "official_url": "https://fdc.nal.usda.gov/",
+  "download_url": "https://api.nal.usda.gov/fdc/v1/foods/search",
+  "license": "Public Domain (US Government)",
+  "download_date": "2026-07-01T03:30:27Z",
+  "file_format": "JSON",
+  "number_of_records": 60,
+  "sample_size": "60 food items",
+  "local_path": "raw/nutrition/USDA/usda_fdc_sample.json",
+  "description": "Nutrient profiles including energy, protein, lipid, and mineral contents for formulation bases.",
+  "status": "SUCCESS",
+  "version": "1.0"
+}

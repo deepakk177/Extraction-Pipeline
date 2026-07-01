@@ -1,0 +1,15 @@
+{
+  "dataset_name": "FSBI-DB",
+  "source": "Food Systems Biology Database",
+  "official_url": "https://cosylab.iiitd.edu.in/fsbidb/",
+  "download_url": "https://cosylab.iiitd.edu.in/fsbidb/tsv",
+  "license": "CC BY-NC-SA 3.0",
+  "download_date": "2026-07-01T03:30:27Z",
+  "file_format": "TSV",
+  "number_of_records": 60,
+  "sample_size": "60 ingredient-molecule associations",
+  "local_path": "raw/flavor/FSBI-DB/fsbi_db_sample.tsv",
+  "description": "Food systems biology associations linking compounds to human sensory and biological receptors.",
+  "status": "SUCCESS",
+  "version": "1.0"
+}

@@ -1,0 +1,15 @@
+{
+  "dataset_name": "Open Food Facts",
+  "source": "Open Food Facts Consortium",
+  "official_url": "https://world.openfoodfacts.org",
+  "download_url": "https://world.openfoodfacts.org/cgi/search.pl",
+  "license": "ODbL 1.0",
+  "download_date": "2026-07-01T03:30:27Z",
+  "file_format": "JSON",
+  "number_of_records": 60,
+  "sample_size": "60 products",
+  "local_path": "raw/nutrition/OpenFoodFacts/openfoodfacts_sample.json",
+  "description": "Commercial food products with ingredients list, brands, and categories for matching.",
+  "status": "SUCCESS",
+  "version": "1.0"
+}

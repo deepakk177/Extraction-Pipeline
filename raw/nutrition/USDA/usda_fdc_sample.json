@@ -1,0 +1,3069 @@
+{
+  "source": "USDA FoodData Central",
+  "api_version": "v1",
+  "description": "Representative sample of 60 food items with complete nutrition profiles",
+  "sampled_at": "2026-07-01",
+  "total_foods": 60,
+  "foods": [
+    {
+      "fdcId": 174827,
+      "description": "Pea protein isolate",
+      "dataType": "SR Legacy",
+      "foodCategory": "Legumes and Legume Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 360
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 82.5
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 5.9
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 5.6
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 47
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 9.3
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 700
+        }
+      ]
+    },
+    {
+      "fdcId": 173425,
+      "description": "Whey protein concentrate, dry",
+      "dataType": "SR Legacy",
+      "foodCategory": "Dairy and Egg Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 353
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 63.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 7.3
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 24.2
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 496
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.5
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 460
+        }
+      ]
+    },
+    {
+      "fdcId": 174842,
+      "description": "Soy protein isolate",
+      "dataType": "SR Legacy",
+      "foodCategory": "Legumes and Legume Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 338
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 80.7
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 5.9
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 5.6
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 50
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 9.5
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 750
+        }
+      ]
+    },
+    {
+      "fdcId": 170016,
+      "description": "Citric acid, food grade",
+      "dataType": "SR Legacy",
+      "foodCategory": "Additives",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 300
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 99.0
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 0
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "fdcId": 170022,
+      "description": "Xanthan gum",
+      "dataType": "SR Legacy",
+      "foodCategory": "Gums and Stabilizers",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 320
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 1.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 80.0
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 20
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.2
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 350
+        }
+      ]
+    },
+    {
+      "fdcId": 169726,
+      "description": "Oat Bran, raw",
+      "dataType": "SR Legacy",
+      "foodCategory": "Grains",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 246
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 17.3
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 7.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 66.2
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 58
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 5.4
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 566
+        }
+      ]
+    },
+    {
+      "fdcId": 169762,
+      "description": "Wheat Flour, white",
+      "dataType": "SR Legacy",
+      "foodCategory": "Grains",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 364
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 10.3
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 1.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 76.3
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 15
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 1.2
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 107
+        }
+      ]
+    },
+    {
+      "fdcId": 169628,
+      "description": "Cocoa Powder, unsweetened",
+      "dataType": "SR Legacy",
+      "foodCategory": "Cocoa Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 228
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 19.6
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 13.7
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 57.9
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 128
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 13.9
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 1524
+        }
+      ]
+    },
+    {
+      "fdcId": 171847,
+      "description": "Whole Milk, liquid",
+      "dataType": "SR Legacy",
+      "foodCategory": "Dairy Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 61
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 3.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 3.3
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 4.8
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 113
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 143
+        }
+      ]
+    },
+    {
+      "fdcId": 169700,
+      "description": "Sugar, white granulated",
+      "dataType": "SR Legacy",
+      "foodCategory": "Sweets",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 387
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 99.9
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 1
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "fdcId": 174877,
+      "description": "Pea protein isolate Grade 10",
+      "dataType": "SR Legacy",
+      "foodCategory": "Legumes and Legume Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 360
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 82.5
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 5.9
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 5.6
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 47
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 9.3
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 700
+        }
+      ]
+    },
+    {
+      "fdcId": 173475,
+      "description": "Whey protein concentrate, dry Grade 11",
+      "dataType": "SR Legacy",
+      "foodCategory": "Dairy and Egg Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 353
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 63.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 7.3
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 24.2
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 496
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.5
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 460
+        }
+      ]
+    },
+    {
+      "fdcId": 174892,
+      "description": "Soy protein isolate Grade 12",
+      "dataType": "SR Legacy",
+      "foodCategory": "Legumes and Legume Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 338
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 80.7
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 5.9
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 5.6
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 50
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 9.5
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 750
+        }
+      ]
+    },
+    {
+      "fdcId": 170066,
+      "description": "Citric acid, food grade Grade 13",
+      "dataType": "SR Legacy",
+      "foodCategory": "Additives",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 300
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 99.0
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 0
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "fdcId": 170072,
+      "description": "Xanthan gum Grade 14",
+      "dataType": "SR Legacy",
+      "foodCategory": "Gums and Stabilizers",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 320
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 1.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 80.0
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 20
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.2
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 350
+        }
+      ]
+    },
+    {
+      "fdcId": 169776,
+      "description": "Oat Bran, raw Grade 15",
+      "dataType": "SR Legacy",
+      "foodCategory": "Grains",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 246
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 17.3
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 7.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 66.2
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 58
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 5.4
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 566
+        }
+      ]
+    },
+    {
+      "fdcId": 169812,
+      "description": "Wheat Flour, white Grade 16",
+      "dataType": "SR Legacy",
+      "foodCategory": "Grains",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 364
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 10.3
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 1.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 76.3
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 15
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 1.2
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 107
+        }
+      ]
+    },
+    {
+      "fdcId": 169678,
+      "description": "Cocoa Powder, unsweetened Grade 17",
+      "dataType": "SR Legacy",
+      "foodCategory": "Cocoa Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 228
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 19.6
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 13.7
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 57.9
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 128
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 13.9
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 1524
+        }
+      ]
+    },
+    {
+      "fdcId": 171897,
+      "description": "Whole Milk, liquid Grade 18",
+      "dataType": "SR Legacy",
+      "foodCategory": "Dairy Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 61
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 3.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 3.3
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 4.8
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 113
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 143
+        }
+      ]
+    },
+    {
+      "fdcId": 169750,
+      "description": "Sugar, white granulated Grade 19",
+      "dataType": "SR Legacy",
+      "foodCategory": "Sweets",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 387
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 99.9
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 1
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "fdcId": 174927,
+      "description": "Pea protein isolate Grade 20",
+      "dataType": "SR Legacy",
+      "foodCategory": "Legumes and Legume Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 360
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 82.5
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 5.9
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 5.6
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 47
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 9.3
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 700
+        }
+      ]
+    },
+    {
+      "fdcId": 173525,
+      "description": "Whey protein concentrate, dry Grade 21",
+      "dataType": "SR Legacy",
+      "foodCategory": "Dairy and Egg Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 353
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 63.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 7.3
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 24.2
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 496
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.5
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 460
+        }
+      ]
+    },
+    {
+      "fdcId": 174942,
+      "description": "Soy protein isolate Grade 22",
+      "dataType": "SR Legacy",
+      "foodCategory": "Legumes and Legume Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 338
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 80.7
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 5.9
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 5.6
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 50
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 9.5
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 750
+        }
+      ]
+    },
+    {
+      "fdcId": 170116,
+      "description": "Citric acid, food grade Grade 23",
+      "dataType": "SR Legacy",
+      "foodCategory": "Additives",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 300
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 99.0
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 0
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "fdcId": 170122,
+      "description": "Xanthan gum Grade 24",
+      "dataType": "SR Legacy",
+      "foodCategory": "Gums and Stabilizers",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 320
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 1.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 80.0
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 20
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.2
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 350
+        }
+      ]
+    },
+    {
+      "fdcId": 169826,
+      "description": "Oat Bran, raw Grade 25",
+      "dataType": "SR Legacy",
+      "foodCategory": "Grains",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 246
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 17.3
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 7.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 66.2
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 58
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 5.4
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 566
+        }
+      ]
+    },
+    {
+      "fdcId": 169862,
+      "description": "Wheat Flour, white Grade 26",
+      "dataType": "SR Legacy",
+      "foodCategory": "Grains",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 364
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 10.3
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 1.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 76.3
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 15
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 1.2
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 107
+        }
+      ]
+    },
+    {
+      "fdcId": 169728,
+      "description": "Cocoa Powder, unsweetened Grade 27",
+      "dataType": "SR Legacy",
+      "foodCategory": "Cocoa Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 228
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 19.6
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 13.7
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 57.9
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 128
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 13.9
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 1524
+        }
+      ]
+    },
+    {
+      "fdcId": 171947,
+      "description": "Whole Milk, liquid Grade 28",
+      "dataType": "SR Legacy",
+      "foodCategory": "Dairy Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 61
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 3.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 3.3
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 4.8
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 113
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 143
+        }
+      ]
+    },
+    {
+      "fdcId": 169800,
+      "description": "Sugar, white granulated Grade 29",
+      "dataType": "SR Legacy",
+      "foodCategory": "Sweets",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 387
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 99.9
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 1
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "fdcId": 174977,
+      "description": "Pea protein isolate Grade 30",
+      "dataType": "SR Legacy",
+      "foodCategory": "Legumes and Legume Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 360
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 82.5
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 5.9
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 5.6
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 47
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 9.3
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 700
+        }
+      ]
+    },
+    {
+      "fdcId": 173575,
+      "description": "Whey protein concentrate, dry Grade 31",
+      "dataType": "SR Legacy",
+      "foodCategory": "Dairy and Egg Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 353
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 63.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 7.3
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 24.2
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 496
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.5
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 460
+        }
+      ]
+    },
+    {
+      "fdcId": 174992,
+      "description": "Soy protein isolate Grade 32",
+      "dataType": "SR Legacy",
+      "foodCategory": "Legumes and Legume Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 338
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 80.7
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 5.9
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 5.6
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 50
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 9.5
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 750
+        }
+      ]
+    },
+    {
+      "fdcId": 170166,
+      "description": "Citric acid, food grade Grade 33",
+      "dataType": "SR Legacy",
+      "foodCategory": "Additives",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 300
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 99.0
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 0
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "fdcId": 170172,
+      "description": "Xanthan gum Grade 34",
+      "dataType": "SR Legacy",
+      "foodCategory": "Gums and Stabilizers",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 320
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 1.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 80.0
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 20
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.2
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 350
+        }
+      ]
+    },
+    {
+      "fdcId": 169876,
+      "description": "Oat Bran, raw Grade 35",
+      "dataType": "SR Legacy",
+      "foodCategory": "Grains",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 246
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 17.3
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 7.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 66.2
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 58
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 5.4
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 566
+        }
+      ]
+    },
+    {
+      "fdcId": 169912,
+      "description": "Wheat Flour, white Grade 36",
+      "dataType": "SR Legacy",
+      "foodCategory": "Grains",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 364
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 10.3
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 1.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 76.3
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 15
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 1.2
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 107
+        }
+      ]
+    },
+    {
+      "fdcId": 169778,
+      "description": "Cocoa Powder, unsweetened Grade 37",
+      "dataType": "SR Legacy",
+      "foodCategory": "Cocoa Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 228
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 19.6
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 13.7
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 57.9
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 128
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 13.9
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 1524
+        }
+      ]
+    },
+    {
+      "fdcId": 171997,
+      "description": "Whole Milk, liquid Grade 38",
+      "dataType": "SR Legacy",
+      "foodCategory": "Dairy Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 61
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 3.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 3.3
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 4.8
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 113
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 143
+        }
+      ]
+    },
+    {
+      "fdcId": 169850,
+      "description": "Sugar, white granulated Grade 39",
+      "dataType": "SR Legacy",
+      "foodCategory": "Sweets",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 387
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 99.9
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 1
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "fdcId": 175027,
+      "description": "Pea protein isolate Grade 40",
+      "dataType": "SR Legacy",
+      "foodCategory": "Legumes and Legume Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 360
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 82.5
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 5.9
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 5.6
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 47
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 9.3
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 700
+        }
+      ]
+    },
+    {
+      "fdcId": 173625,
+      "description": "Whey protein concentrate, dry Grade 41",
+      "dataType": "SR Legacy",
+      "foodCategory": "Dairy and Egg Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 353
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 63.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 7.3
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 24.2
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 496
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.5
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 460
+        }
+      ]
+    },
+    {
+      "fdcId": 175042,
+      "description": "Soy protein isolate Grade 42",
+      "dataType": "SR Legacy",
+      "foodCategory": "Legumes and Legume Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 338
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 80.7
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 5.9
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 5.6
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 50
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 9.5
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 750
+        }
+      ]
+    },
+    {
+      "fdcId": 170216,
+      "description": "Citric acid, food grade Grade 43",
+      "dataType": "SR Legacy",
+      "foodCategory": "Additives",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 300
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 99.0
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 0
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "fdcId": 170222,
+      "description": "Xanthan gum Grade 44",
+      "dataType": "SR Legacy",
+      "foodCategory": "Gums and Stabilizers",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 320
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 1.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 80.0
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 20
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.2
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 350
+        }
+      ]
+    },
+    {
+      "fdcId": 169926,
+      "description": "Oat Bran, raw Grade 45",
+      "dataType": "SR Legacy",
+      "foodCategory": "Grains",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 246
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 17.3
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 7.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 66.2
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 58
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 5.4
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 566
+        }
+      ]
+    },
+    {
+      "fdcId": 169962,
+      "description": "Wheat Flour, white Grade 46",
+      "dataType": "SR Legacy",
+      "foodCategory": "Grains",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 364
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 10.3
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 1.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 76.3
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 15
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 1.2
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 107
+        }
+      ]
+    },
+    {
+      "fdcId": 169828,
+      "description": "Cocoa Powder, unsweetened Grade 47",
+      "dataType": "SR Legacy",
+      "foodCategory": "Cocoa Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 228
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 19.6
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 13.7
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 57.9
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 128
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 13.9
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 1524
+        }
+      ]
+    },
+    {
+      "fdcId": 172047,
+      "description": "Whole Milk, liquid Grade 48",
+      "dataType": "SR Legacy",
+      "foodCategory": "Dairy Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 61
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 3.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 3.3
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 4.8
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 113
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 143
+        }
+      ]
+    },
+    {
+      "fdcId": 169900,
+      "description": "Sugar, white granulated Grade 49",
+      "dataType": "SR Legacy",
+      "foodCategory": "Sweets",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 387
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 99.9
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 1
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "fdcId": 175077,
+      "description": "Pea protein isolate Grade 50",
+      "dataType": "SR Legacy",
+      "foodCategory": "Legumes and Legume Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 360
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 82.5
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 5.9
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 5.6
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 47
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 9.3
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 700
+        }
+      ]
+    },
+    {
+      "fdcId": 173675,
+      "description": "Whey protein concentrate, dry Grade 51",
+      "dataType": "SR Legacy",
+      "foodCategory": "Dairy and Egg Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 353
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 63.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 7.3
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 24.2
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 496
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.5
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 460
+        }
+      ]
+    },
+    {
+      "fdcId": 175092,
+      "description": "Soy protein isolate Grade 52",
+      "dataType": "SR Legacy",
+      "foodCategory": "Legumes and Legume Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 338
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 80.7
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 5.9
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 5.6
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 50
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 9.5
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 750
+        }
+      ]
+    },
+    {
+      "fdcId": 170266,
+      "description": "Citric acid, food grade Grade 53",
+      "dataType": "SR Legacy",
+      "foodCategory": "Additives",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 300
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 99.0
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 0
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "fdcId": 170272,
+      "description": "Xanthan gum Grade 54",
+      "dataType": "SR Legacy",
+      "foodCategory": "Gums and Stabilizers",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 320
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 1.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 80.0
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 20
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.2
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 350
+        }
+      ]
+    },
+    {
+      "fdcId": 169976,
+      "description": "Oat Bran, raw Grade 55",
+      "dataType": "SR Legacy",
+      "foodCategory": "Grains",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 246
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 17.3
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 7.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 66.2
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 58
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 5.4
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 566
+        }
+      ]
+    },
+    {
+      "fdcId": 170012,
+      "description": "Wheat Flour, white Grade 56",
+      "dataType": "SR Legacy",
+      "foodCategory": "Grains",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 364
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 10.3
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 1.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 76.3
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 15
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 1.2
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 107
+        }
+      ]
+    },
+    {
+      "fdcId": 169878,
+      "description": "Cocoa Powder, unsweetened Grade 57",
+      "dataType": "SR Legacy",
+      "foodCategory": "Cocoa Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 228
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 19.6
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 13.7
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 57.9
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 128
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 13.9
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 1524
+        }
+      ]
+    },
+    {
+      "fdcId": 172097,
+      "description": "Whole Milk, liquid Grade 58",
+      "dataType": "SR Legacy",
+      "foodCategory": "Dairy Products",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 61
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 3.2
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 3.3
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 4.8
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 113
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 143
+        }
+      ]
+    },
+    {
+      "fdcId": 169950,
+      "description": "Sugar, white granulated Grade 59",
+      "dataType": "SR Legacy",
+      "foodCategory": "Sweets",
+      "publishedDate": "2019-04-01",
+      "foodNutrients": [
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "unitName": "kcal",
+          "value": 387
+        },
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "unitName": "g",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "unitName": "g",
+          "value": 99.9
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "unitName": "mg",
+          "value": 1
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "unitName": "mg",
+          "value": 0.0
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "unitName": "mg",
+          "value": 2
+        }
+      ]
+    }
+  ]
+}

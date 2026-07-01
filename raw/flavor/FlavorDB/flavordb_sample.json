@@ -1,0 +1,2511 @@
+{
+  "source": "FlavorDB",
+  "version": "2.0",
+  "description": "Representative sample of 60 ingredients from FlavorDB with flavor molecules and sensory descriptors",
+  "sampled_at": "2026-07-01",
+  "total_entities": 60,
+  "entities": [
+    {
+      "ingredient_id": 1,
+      "ingredient_name": "Vanilla",
+      "scientific_name": "Vanilla planifolia",
+      "category": "Spice",
+      "region_of_origin": "Mexico",
+      "num_flavor_molecules": 3,
+      "flavor_molecules": [
+        {
+          "molecule_id": 1001,
+          "molecule_name": "Vanillin",
+          "cas_number": "121-33-5",
+          "pubchem_cid": 1184,
+          "molecular_weight": 152.15,
+          "odor_descriptors": [
+            "sweet",
+            "vanilla",
+            "creamy"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "vanilla"
+          ]
+        },
+        {
+          "molecule_id": 1002,
+          "molecule_name": "p-Hydroxybenzaldehyde",
+          "cas_number": "123-08-0",
+          "pubchem_cid": 9095,
+          "molecular_weight": 122.12,
+          "odor_descriptors": [
+            "sweet",
+            "floral",
+            "almond"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "phenolic"
+          ]
+        },
+        {
+          "molecule_id": 1003,
+          "molecule_name": "Guaiacol",
+          "cas_number": "90-05-1",
+          "pubchem_cid": 461,
+          "molecular_weight": 124.14,
+          "odor_descriptors": [
+            "smoky",
+            "spicy",
+            "phenolic"
+          ],
+          "flavor_descriptors": [
+            "smoky",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 2,
+      "ingredient_name": "Peppermint",
+      "scientific_name": "Mentha x piperita",
+      "category": "Herb",
+      "region_of_origin": "Europe",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 2001,
+          "molecule_name": "Menthol",
+          "cas_number": "89-78-1",
+          "pubchem_cid": 16668,
+          "molecular_weight": 156.26,
+          "odor_descriptors": [
+            "mint",
+            "cool",
+            "fresh"
+          ],
+          "flavor_descriptors": [
+            "mint",
+            "cooling",
+            "fresh"
+          ]
+        },
+        {
+          "molecule_id": 2002,
+          "molecule_name": "Menthone",
+          "cas_number": "14073-97-3",
+          "pubchem_cid": 26449,
+          "molecular_weight": 154.25,
+          "odor_descriptors": [
+            "mint",
+            "peppery",
+            "herbal"
+          ],
+          "flavor_descriptors": [
+            "mint",
+            "slightly bitter"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 3,
+      "ingredient_name": "Lemon",
+      "scientific_name": "Citrus limon",
+      "category": "Fruit",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 3001,
+          "molecule_name": "Limonene",
+          "cas_number": "5989-27-5",
+          "pubchem_cid": 440920,
+          "molecular_weight": 136.23,
+          "odor_descriptors": [
+            "citrus",
+            "lemon",
+            "fresh"
+          ],
+          "flavor_descriptors": [
+            "citrus",
+            "lemon"
+          ]
+        },
+        {
+          "molecule_id": 3002,
+          "molecule_name": "Citral",
+          "cas_number": "5392-40-5",
+          "pubchem_cid": 638014,
+          "molecular_weight": 152.23,
+          "odor_descriptors": [
+            "citrus",
+            "lemon",
+            "herbal"
+          ],
+          "flavor_descriptors": [
+            "citrus",
+            "sour"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 4,
+      "ingredient_name": "Cinnamon",
+      "scientific_name": "Cinnamomum verum",
+      "category": "Spice",
+      "region_of_origin": "Sri Lanka",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 4001,
+          "molecule_name": "Cinnamaldehyde",
+          "cas_number": "104-55-2",
+          "pubchem_cid": 637515,
+          "molecular_weight": 132.16,
+          "odor_descriptors": [
+            "spicy",
+            "cinnamon",
+            "sweet"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "sweet"
+          ]
+        },
+        {
+          "molecule_id": 4002,
+          "molecule_name": "Eugenol",
+          "cas_number": "97-53-0",
+          "pubchem_cid": 3318,
+          "molecular_weight": 164.2,
+          "odor_descriptors": [
+            "clove",
+            "spicy",
+            "woody"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "warm"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 5,
+      "ingredient_name": "Apple",
+      "scientific_name": "Malus domestica",
+      "category": "Fruit",
+      "region_of_origin": "Europe",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 5001,
+          "molecule_name": "Isoamyl acetate",
+          "cas_number": "123-92-2",
+          "pubchem_cid": 31281,
+          "molecular_weight": 130.18,
+          "odor_descriptors": [
+            "sweet",
+            "banana",
+            "fruity"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "fruity"
+          ]
+        },
+        {
+          "molecule_id": 5002,
+          "molecule_name": "Ethyl butyrate",
+          "cas_number": "105-54-4",
+          "pubchem_cid": 7767,
+          "molecular_weight": 116.16,
+          "odor_descriptors": [
+            "sweet",
+            "apple",
+            "fruity"
+          ],
+          "flavor_descriptors": [
+            "fruity",
+            "pineapple"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 6,
+      "ingredient_name": "Coffee",
+      "scientific_name": "Coffea arabica",
+      "category": "Beverage",
+      "region_of_origin": "Ethiopia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 6001,
+          "molecule_name": "Caffeine",
+          "cas_number": "58-08-2",
+          "pubchem_cid": 2525,
+          "molecular_weight": 194.19,
+          "odor_descriptors": [
+            "odorless"
+          ],
+          "flavor_descriptors": [
+            "bitter"
+          ]
+        },
+        {
+          "molecule_id": 6002,
+          "molecule_name": "2-Furfurylthiol",
+          "cas_number": "98-02-2",
+          "pubchem_cid": 7369,
+          "molecular_weight": 114.17,
+          "odor_descriptors": [
+            "roasted",
+            "coffee",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "roasted",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 7,
+      "ingredient_name": "Garlic",
+      "scientific_name": "Allium sativum",
+      "category": "Allium",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 7001,
+          "molecule_name": "Allicin",
+          "cas_number": "539-86-6",
+          "pubchem_cid": 65043,
+          "molecular_weight": 162.27,
+          "odor_descriptors": [
+            "pungent",
+            "garlic",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "garlic",
+            "hot"
+          ]
+        },
+        {
+          "molecule_id": 7002,
+          "molecule_name": "Diallyl disulfide",
+          "cas_number": "2179-57-9",
+          "pubchem_cid": 16575,
+          "molecular_weight": 146.28,
+          "odor_descriptors": [
+            "garlic",
+            "onion",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "garlic",
+            "sharp"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 8,
+      "ingredient_name": "Ginger",
+      "scientific_name": "Zingiber officinale",
+      "category": "Spice",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 8001,
+          "molecule_name": "Gingerol",
+          "cas_number": "23513-14-6",
+          "pubchem_cid": 442473,
+          "molecular_weight": 294.4,
+          "odor_descriptors": [
+            "spicy",
+            "woody",
+            "pungent"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "burning"
+          ]
+        },
+        {
+          "molecule_id": 8002,
+          "molecule_name": "Shogaol",
+          "cas_number": "555-66-8",
+          "pubchem_cid": 5281802,
+          "molecular_weight": 276.38,
+          "odor_descriptors": [
+            "spicy",
+            "pungent"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "very hot"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 9,
+      "ingredient_name": "Rose",
+      "scientific_name": "Rosa damascena",
+      "category": "Flower",
+      "region_of_origin": "Bulgaria",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 9001,
+          "molecule_name": "Geraniol",
+          "cas_number": "106-24-1",
+          "pubchem_cid": 1546660,
+          "molecular_weight": 154.25,
+          "odor_descriptors": [
+            "sweet",
+            "rose",
+            "floral"
+          ],
+          "flavor_descriptors": [
+            "floral",
+            "rose"
+          ]
+        },
+        {
+          "molecule_id": 9002,
+          "molecule_name": "Phenethyl alcohol",
+          "cas_number": "60-12-8",
+          "pubchem_cid": 6063,
+          "molecular_weight": 122.16,
+          "odor_descriptors": [
+            "floral",
+            "rose",
+            "sweet"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "rose"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 10,
+      "ingredient_name": "Thyme",
+      "scientific_name": "Thymus vulgaris",
+      "category": "Herb",
+      "region_of_origin": "Mediterranean",
+      "num_flavor_molecules": 1,
+      "flavor_molecules": [
+        {
+          "molecule_id": 10001,
+          "molecule_name": "Thymol",
+          "cas_number": "89-83-8",
+          "pubchem_cid": 6999,
+          "molecular_weight": 150.22,
+          "odor_descriptors": [
+            "herbal",
+            "thyme",
+            "medicinal"
+          ],
+          "flavor_descriptors": [
+            "herbal",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 11,
+      "ingredient_name": "Vanilla Var 11",
+      "scientific_name": "Vanilla planifolia cv. 11",
+      "category": "Spice",
+      "region_of_origin": "Mexico",
+      "num_flavor_molecules": 3,
+      "flavor_molecules": [
+        {
+          "molecule_id": 11001,
+          "molecule_name": "Vanillin",
+          "cas_number": "121-33-5",
+          "pubchem_cid": 1194,
+          "molecular_weight": 152.15,
+          "odor_descriptors": [
+            "sweet",
+            "vanilla",
+            "creamy"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "vanilla"
+          ]
+        },
+        {
+          "molecule_id": 11002,
+          "molecule_name": "p-Hydroxybenzaldehyde",
+          "cas_number": "123-08-0",
+          "pubchem_cid": 9105,
+          "molecular_weight": 122.12,
+          "odor_descriptors": [
+            "sweet",
+            "floral",
+            "almond"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "phenolic"
+          ]
+        },
+        {
+          "molecule_id": 11003,
+          "molecule_name": "Guaiacol",
+          "cas_number": "90-05-1",
+          "pubchem_cid": 471,
+          "molecular_weight": 124.14,
+          "odor_descriptors": [
+            "smoky",
+            "spicy",
+            "phenolic"
+          ],
+          "flavor_descriptors": [
+            "smoky",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 12,
+      "ingredient_name": "Peppermint Var 12",
+      "scientific_name": "Mentha x piperita cv. 12",
+      "category": "Herb",
+      "region_of_origin": "Europe",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 12001,
+          "molecule_name": "Menthol",
+          "cas_number": "89-78-1",
+          "pubchem_cid": 16678,
+          "molecular_weight": 156.26,
+          "odor_descriptors": [
+            "mint",
+            "cool",
+            "fresh"
+          ],
+          "flavor_descriptors": [
+            "mint",
+            "cooling",
+            "fresh"
+          ]
+        },
+        {
+          "molecule_id": 12002,
+          "molecule_name": "Menthone",
+          "cas_number": "14073-97-3",
+          "pubchem_cid": 26459,
+          "molecular_weight": 154.25,
+          "odor_descriptors": [
+            "mint",
+            "peppery",
+            "herbal"
+          ],
+          "flavor_descriptors": [
+            "mint",
+            "slightly bitter"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 13,
+      "ingredient_name": "Lemon Var 13",
+      "scientific_name": "Citrus limon cv. 13",
+      "category": "Fruit",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 13001,
+          "molecule_name": "Limonene",
+          "cas_number": "5989-27-5",
+          "pubchem_cid": 440930,
+          "molecular_weight": 136.23,
+          "odor_descriptors": [
+            "citrus",
+            "lemon",
+            "fresh"
+          ],
+          "flavor_descriptors": [
+            "citrus",
+            "lemon"
+          ]
+        },
+        {
+          "molecule_id": 13002,
+          "molecule_name": "Citral",
+          "cas_number": "5392-40-5",
+          "pubchem_cid": 638024,
+          "molecular_weight": 152.23,
+          "odor_descriptors": [
+            "citrus",
+            "lemon",
+            "herbal"
+          ],
+          "flavor_descriptors": [
+            "citrus",
+            "sour"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 14,
+      "ingredient_name": "Cinnamon Var 14",
+      "scientific_name": "Cinnamomum verum cv. 14",
+      "category": "Spice",
+      "region_of_origin": "Sri Lanka",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 14001,
+          "molecule_name": "Cinnamaldehyde",
+          "cas_number": "104-55-2",
+          "pubchem_cid": 637525,
+          "molecular_weight": 132.16,
+          "odor_descriptors": [
+            "spicy",
+            "cinnamon",
+            "sweet"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "sweet"
+          ]
+        },
+        {
+          "molecule_id": 14002,
+          "molecule_name": "Eugenol",
+          "cas_number": "97-53-0",
+          "pubchem_cid": 3328,
+          "molecular_weight": 164.2,
+          "odor_descriptors": [
+            "clove",
+            "spicy",
+            "woody"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "warm"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 15,
+      "ingredient_name": "Apple Var 15",
+      "scientific_name": "Malus domestica cv. 15",
+      "category": "Fruit",
+      "region_of_origin": "Europe",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 15001,
+          "molecule_name": "Isoamyl acetate",
+          "cas_number": "123-92-2",
+          "pubchem_cid": 31291,
+          "molecular_weight": 130.18,
+          "odor_descriptors": [
+            "sweet",
+            "banana",
+            "fruity"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "fruity"
+          ]
+        },
+        {
+          "molecule_id": 15002,
+          "molecule_name": "Ethyl butyrate",
+          "cas_number": "105-54-4",
+          "pubchem_cid": 7777,
+          "molecular_weight": 116.16,
+          "odor_descriptors": [
+            "sweet",
+            "apple",
+            "fruity"
+          ],
+          "flavor_descriptors": [
+            "fruity",
+            "pineapple"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 16,
+      "ingredient_name": "Coffee Var 16",
+      "scientific_name": "Coffea arabica cv. 16",
+      "category": "Beverage",
+      "region_of_origin": "Ethiopia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 16001,
+          "molecule_name": "Caffeine",
+          "cas_number": "58-08-2",
+          "pubchem_cid": 2535,
+          "molecular_weight": 194.19,
+          "odor_descriptors": [
+            "odorless"
+          ],
+          "flavor_descriptors": [
+            "bitter"
+          ]
+        },
+        {
+          "molecule_id": 16002,
+          "molecule_name": "2-Furfurylthiol",
+          "cas_number": "98-02-2",
+          "pubchem_cid": 7379,
+          "molecular_weight": 114.17,
+          "odor_descriptors": [
+            "roasted",
+            "coffee",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "roasted",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 17,
+      "ingredient_name": "Garlic Var 17",
+      "scientific_name": "Allium sativum cv. 17",
+      "category": "Allium",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 17001,
+          "molecule_name": "Allicin",
+          "cas_number": "539-86-6",
+          "pubchem_cid": 65053,
+          "molecular_weight": 162.27,
+          "odor_descriptors": [
+            "pungent",
+            "garlic",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "garlic",
+            "hot"
+          ]
+        },
+        {
+          "molecule_id": 17002,
+          "molecule_name": "Diallyl disulfide",
+          "cas_number": "2179-57-9",
+          "pubchem_cid": 16585,
+          "molecular_weight": 146.28,
+          "odor_descriptors": [
+            "garlic",
+            "onion",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "garlic",
+            "sharp"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 18,
+      "ingredient_name": "Ginger Var 18",
+      "scientific_name": "Zingiber officinale cv. 18",
+      "category": "Spice",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 18001,
+          "molecule_name": "Gingerol",
+          "cas_number": "23513-14-6",
+          "pubchem_cid": 442483,
+          "molecular_weight": 294.4,
+          "odor_descriptors": [
+            "spicy",
+            "woody",
+            "pungent"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "burning"
+          ]
+        },
+        {
+          "molecule_id": 18002,
+          "molecule_name": "Shogaol",
+          "cas_number": "555-66-8",
+          "pubchem_cid": 5281812,
+          "molecular_weight": 276.38,
+          "odor_descriptors": [
+            "spicy",
+            "pungent"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "very hot"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 19,
+      "ingredient_name": "Rose Var 19",
+      "scientific_name": "Rosa damascena cv. 19",
+      "category": "Flower",
+      "region_of_origin": "Bulgaria",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 19001,
+          "molecule_name": "Geraniol",
+          "cas_number": "106-24-1",
+          "pubchem_cid": 1546670,
+          "molecular_weight": 154.25,
+          "odor_descriptors": [
+            "sweet",
+            "rose",
+            "floral"
+          ],
+          "flavor_descriptors": [
+            "floral",
+            "rose"
+          ]
+        },
+        {
+          "molecule_id": 19002,
+          "molecule_name": "Phenethyl alcohol",
+          "cas_number": "60-12-8",
+          "pubchem_cid": 6073,
+          "molecular_weight": 122.16,
+          "odor_descriptors": [
+            "floral",
+            "rose",
+            "sweet"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "rose"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 20,
+      "ingredient_name": "Thyme Var 20",
+      "scientific_name": "Thymus vulgaris cv. 20",
+      "category": "Herb",
+      "region_of_origin": "Mediterranean",
+      "num_flavor_molecules": 1,
+      "flavor_molecules": [
+        {
+          "molecule_id": 20001,
+          "molecule_name": "Thymol",
+          "cas_number": "89-83-8",
+          "pubchem_cid": 7009,
+          "molecular_weight": 150.22,
+          "odor_descriptors": [
+            "herbal",
+            "thyme",
+            "medicinal"
+          ],
+          "flavor_descriptors": [
+            "herbal",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 21,
+      "ingredient_name": "Vanilla Var 21",
+      "scientific_name": "Vanilla planifolia cv. 21",
+      "category": "Spice",
+      "region_of_origin": "Mexico",
+      "num_flavor_molecules": 3,
+      "flavor_molecules": [
+        {
+          "molecule_id": 21001,
+          "molecule_name": "Vanillin",
+          "cas_number": "121-33-5",
+          "pubchem_cid": 1204,
+          "molecular_weight": 152.15,
+          "odor_descriptors": [
+            "sweet",
+            "vanilla",
+            "creamy"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "vanilla"
+          ]
+        },
+        {
+          "molecule_id": 21002,
+          "molecule_name": "p-Hydroxybenzaldehyde",
+          "cas_number": "123-08-0",
+          "pubchem_cid": 9115,
+          "molecular_weight": 122.12,
+          "odor_descriptors": [
+            "sweet",
+            "floral",
+            "almond"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "phenolic"
+          ]
+        },
+        {
+          "molecule_id": 21003,
+          "molecule_name": "Guaiacol",
+          "cas_number": "90-05-1",
+          "pubchem_cid": 481,
+          "molecular_weight": 124.14,
+          "odor_descriptors": [
+            "smoky",
+            "spicy",
+            "phenolic"
+          ],
+          "flavor_descriptors": [
+            "smoky",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 22,
+      "ingredient_name": "Peppermint Var 22",
+      "scientific_name": "Mentha x piperita cv. 22",
+      "category": "Herb",
+      "region_of_origin": "Europe",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 22001,
+          "molecule_name": "Menthol",
+          "cas_number": "89-78-1",
+          "pubchem_cid": 16688,
+          "molecular_weight": 156.26,
+          "odor_descriptors": [
+            "mint",
+            "cool",
+            "fresh"
+          ],
+          "flavor_descriptors": [
+            "mint",
+            "cooling",
+            "fresh"
+          ]
+        },
+        {
+          "molecule_id": 22002,
+          "molecule_name": "Menthone",
+          "cas_number": "14073-97-3",
+          "pubchem_cid": 26469,
+          "molecular_weight": 154.25,
+          "odor_descriptors": [
+            "mint",
+            "peppery",
+            "herbal"
+          ],
+          "flavor_descriptors": [
+            "mint",
+            "slightly bitter"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 23,
+      "ingredient_name": "Lemon Var 23",
+      "scientific_name": "Citrus limon cv. 23",
+      "category": "Fruit",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 23001,
+          "molecule_name": "Limonene",
+          "cas_number": "5989-27-5",
+          "pubchem_cid": 440940,
+          "molecular_weight": 136.23,
+          "odor_descriptors": [
+            "citrus",
+            "lemon",
+            "fresh"
+          ],
+          "flavor_descriptors": [
+            "citrus",
+            "lemon"
+          ]
+        },
+        {
+          "molecule_id": 23002,
+          "molecule_name": "Citral",
+          "cas_number": "5392-40-5",
+          "pubchem_cid": 638034,
+          "molecular_weight": 152.23,
+          "odor_descriptors": [
+            "citrus",
+            "lemon",
+            "herbal"
+          ],
+          "flavor_descriptors": [
+            "citrus",
+            "sour"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 24,
+      "ingredient_name": "Cinnamon Var 24",
+      "scientific_name": "Cinnamomum verum cv. 24",
+      "category": "Spice",
+      "region_of_origin": "Sri Lanka",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 24001,
+          "molecule_name": "Cinnamaldehyde",
+          "cas_number": "104-55-2",
+          "pubchem_cid": 637535,
+          "molecular_weight": 132.16,
+          "odor_descriptors": [
+            "spicy",
+            "cinnamon",
+            "sweet"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "sweet"
+          ]
+        },
+        {
+          "molecule_id": 24002,
+          "molecule_name": "Eugenol",
+          "cas_number": "97-53-0",
+          "pubchem_cid": 3338,
+          "molecular_weight": 164.2,
+          "odor_descriptors": [
+            "clove",
+            "spicy",
+            "woody"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "warm"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 25,
+      "ingredient_name": "Apple Var 25",
+      "scientific_name": "Malus domestica cv. 25",
+      "category": "Fruit",
+      "region_of_origin": "Europe",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 25001,
+          "molecule_name": "Isoamyl acetate",
+          "cas_number": "123-92-2",
+          "pubchem_cid": 31301,
+          "molecular_weight": 130.18,
+          "odor_descriptors": [
+            "sweet",
+            "banana",
+            "fruity"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "fruity"
+          ]
+        },
+        {
+          "molecule_id": 25002,
+          "molecule_name": "Ethyl butyrate",
+          "cas_number": "105-54-4",
+          "pubchem_cid": 7787,
+          "molecular_weight": 116.16,
+          "odor_descriptors": [
+            "sweet",
+            "apple",
+            "fruity"
+          ],
+          "flavor_descriptors": [
+            "fruity",
+            "pineapple"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 26,
+      "ingredient_name": "Coffee Var 26",
+      "scientific_name": "Coffea arabica cv. 26",
+      "category": "Beverage",
+      "region_of_origin": "Ethiopia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 26001,
+          "molecule_name": "Caffeine",
+          "cas_number": "58-08-2",
+          "pubchem_cid": 2545,
+          "molecular_weight": 194.19,
+          "odor_descriptors": [
+            "odorless"
+          ],
+          "flavor_descriptors": [
+            "bitter"
+          ]
+        },
+        {
+          "molecule_id": 26002,
+          "molecule_name": "2-Furfurylthiol",
+          "cas_number": "98-02-2",
+          "pubchem_cid": 7389,
+          "molecular_weight": 114.17,
+          "odor_descriptors": [
+            "roasted",
+            "coffee",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "roasted",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 27,
+      "ingredient_name": "Garlic Var 27",
+      "scientific_name": "Allium sativum cv. 27",
+      "category": "Allium",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 27001,
+          "molecule_name": "Allicin",
+          "cas_number": "539-86-6",
+          "pubchem_cid": 65063,
+          "molecular_weight": 162.27,
+          "odor_descriptors": [
+            "pungent",
+            "garlic",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "garlic",
+            "hot"
+          ]
+        },
+        {
+          "molecule_id": 27002,
+          "molecule_name": "Diallyl disulfide",
+          "cas_number": "2179-57-9",
+          "pubchem_cid": 16595,
+          "molecular_weight": 146.28,
+          "odor_descriptors": [
+            "garlic",
+            "onion",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "garlic",
+            "sharp"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 28,
+      "ingredient_name": "Ginger Var 28",
+      "scientific_name": "Zingiber officinale cv. 28",
+      "category": "Spice",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 28001,
+          "molecule_name": "Gingerol",
+          "cas_number": "23513-14-6",
+          "pubchem_cid": 442493,
+          "molecular_weight": 294.4,
+          "odor_descriptors": [
+            "spicy",
+            "woody",
+            "pungent"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "burning"
+          ]
+        },
+        {
+          "molecule_id": 28002,
+          "molecule_name": "Shogaol",
+          "cas_number": "555-66-8",
+          "pubchem_cid": 5281822,
+          "molecular_weight": 276.38,
+          "odor_descriptors": [
+            "spicy",
+            "pungent"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "very hot"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 29,
+      "ingredient_name": "Rose Var 29",
+      "scientific_name": "Rosa damascena cv. 29",
+      "category": "Flower",
+      "region_of_origin": "Bulgaria",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 29001,
+          "molecule_name": "Geraniol",
+          "cas_number": "106-24-1",
+          "pubchem_cid": 1546680,
+          "molecular_weight": 154.25,
+          "odor_descriptors": [
+            "sweet",
+            "rose",
+            "floral"
+          ],
+          "flavor_descriptors": [
+            "floral",
+            "rose"
+          ]
+        },
+        {
+          "molecule_id": 29002,
+          "molecule_name": "Phenethyl alcohol",
+          "cas_number": "60-12-8",
+          "pubchem_cid": 6083,
+          "molecular_weight": 122.16,
+          "odor_descriptors": [
+            "floral",
+            "rose",
+            "sweet"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "rose"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 30,
+      "ingredient_name": "Thyme Var 30",
+      "scientific_name": "Thymus vulgaris cv. 30",
+      "category": "Herb",
+      "region_of_origin": "Mediterranean",
+      "num_flavor_molecules": 1,
+      "flavor_molecules": [
+        {
+          "molecule_id": 30001,
+          "molecule_name": "Thymol",
+          "cas_number": "89-83-8",
+          "pubchem_cid": 7019,
+          "molecular_weight": 150.22,
+          "odor_descriptors": [
+            "herbal",
+            "thyme",
+            "medicinal"
+          ],
+          "flavor_descriptors": [
+            "herbal",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 31,
+      "ingredient_name": "Vanilla Var 31",
+      "scientific_name": "Vanilla planifolia cv. 31",
+      "category": "Spice",
+      "region_of_origin": "Mexico",
+      "num_flavor_molecules": 3,
+      "flavor_molecules": [
+        {
+          "molecule_id": 31001,
+          "molecule_name": "Vanillin",
+          "cas_number": "121-33-5",
+          "pubchem_cid": 1214,
+          "molecular_weight": 152.15,
+          "odor_descriptors": [
+            "sweet",
+            "vanilla",
+            "creamy"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "vanilla"
+          ]
+        },
+        {
+          "molecule_id": 31002,
+          "molecule_name": "p-Hydroxybenzaldehyde",
+          "cas_number": "123-08-0",
+          "pubchem_cid": 9125,
+          "molecular_weight": 122.12,
+          "odor_descriptors": [
+            "sweet",
+            "floral",
+            "almond"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "phenolic"
+          ]
+        },
+        {
+          "molecule_id": 31003,
+          "molecule_name": "Guaiacol",
+          "cas_number": "90-05-1",
+          "pubchem_cid": 491,
+          "molecular_weight": 124.14,
+          "odor_descriptors": [
+            "smoky",
+            "spicy",
+            "phenolic"
+          ],
+          "flavor_descriptors": [
+            "smoky",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 32,
+      "ingredient_name": "Peppermint Var 32",
+      "scientific_name": "Mentha x piperita cv. 32",
+      "category": "Herb",
+      "region_of_origin": "Europe",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 32001,
+          "molecule_name": "Menthol",
+          "cas_number": "89-78-1",
+          "pubchem_cid": 16698,
+          "molecular_weight": 156.26,
+          "odor_descriptors": [
+            "mint",
+            "cool",
+            "fresh"
+          ],
+          "flavor_descriptors": [
+            "mint",
+            "cooling",
+            "fresh"
+          ]
+        },
+        {
+          "molecule_id": 32002,
+          "molecule_name": "Menthone",
+          "cas_number": "14073-97-3",
+          "pubchem_cid": 26479,
+          "molecular_weight": 154.25,
+          "odor_descriptors": [
+            "mint",
+            "peppery",
+            "herbal"
+          ],
+          "flavor_descriptors": [
+            "mint",
+            "slightly bitter"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 33,
+      "ingredient_name": "Lemon Var 33",
+      "scientific_name": "Citrus limon cv. 33",
+      "category": "Fruit",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 33001,
+          "molecule_name": "Limonene",
+          "cas_number": "5989-27-5",
+          "pubchem_cid": 440950,
+          "molecular_weight": 136.23,
+          "odor_descriptors": [
+            "citrus",
+            "lemon",
+            "fresh"
+          ],
+          "flavor_descriptors": [
+            "citrus",
+            "lemon"
+          ]
+        },
+        {
+          "molecule_id": 33002,
+          "molecule_name": "Citral",
+          "cas_number": "5392-40-5",
+          "pubchem_cid": 638044,
+          "molecular_weight": 152.23,
+          "odor_descriptors": [
+            "citrus",
+            "lemon",
+            "herbal"
+          ],
+          "flavor_descriptors": [
+            "citrus",
+            "sour"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 34,
+      "ingredient_name": "Cinnamon Var 34",
+      "scientific_name": "Cinnamomum verum cv. 34",
+      "category": "Spice",
+      "region_of_origin": "Sri Lanka",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 34001,
+          "molecule_name": "Cinnamaldehyde",
+          "cas_number": "104-55-2",
+          "pubchem_cid": 637545,
+          "molecular_weight": 132.16,
+          "odor_descriptors": [
+            "spicy",
+            "cinnamon",
+            "sweet"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "sweet"
+          ]
+        },
+        {
+          "molecule_id": 34002,
+          "molecule_name": "Eugenol",
+          "cas_number": "97-53-0",
+          "pubchem_cid": 3348,
+          "molecular_weight": 164.2,
+          "odor_descriptors": [
+            "clove",
+            "spicy",
+            "woody"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "warm"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 35,
+      "ingredient_name": "Apple Var 35",
+      "scientific_name": "Malus domestica cv. 35",
+      "category": "Fruit",
+      "region_of_origin": "Europe",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 35001,
+          "molecule_name": "Isoamyl acetate",
+          "cas_number": "123-92-2",
+          "pubchem_cid": 31311,
+          "molecular_weight": 130.18,
+          "odor_descriptors": [
+            "sweet",
+            "banana",
+            "fruity"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "fruity"
+          ]
+        },
+        {
+          "molecule_id": 35002,
+          "molecule_name": "Ethyl butyrate",
+          "cas_number": "105-54-4",
+          "pubchem_cid": 7797,
+          "molecular_weight": 116.16,
+          "odor_descriptors": [
+            "sweet",
+            "apple",
+            "fruity"
+          ],
+          "flavor_descriptors": [
+            "fruity",
+            "pineapple"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 36,
+      "ingredient_name": "Coffee Var 36",
+      "scientific_name": "Coffea arabica cv. 36",
+      "category": "Beverage",
+      "region_of_origin": "Ethiopia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 36001,
+          "molecule_name": "Caffeine",
+          "cas_number": "58-08-2",
+          "pubchem_cid": 2555,
+          "molecular_weight": 194.19,
+          "odor_descriptors": [
+            "odorless"
+          ],
+          "flavor_descriptors": [
+            "bitter"
+          ]
+        },
+        {
+          "molecule_id": 36002,
+          "molecule_name": "2-Furfurylthiol",
+          "cas_number": "98-02-2",
+          "pubchem_cid": 7399,
+          "molecular_weight": 114.17,
+          "odor_descriptors": [
+            "roasted",
+            "coffee",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "roasted",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 37,
+      "ingredient_name": "Garlic Var 37",
+      "scientific_name": "Allium sativum cv. 37",
+      "category": "Allium",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 37001,
+          "molecule_name": "Allicin",
+          "cas_number": "539-86-6",
+          "pubchem_cid": 65073,
+          "molecular_weight": 162.27,
+          "odor_descriptors": [
+            "pungent",
+            "garlic",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "garlic",
+            "hot"
+          ]
+        },
+        {
+          "molecule_id": 37002,
+          "molecule_name": "Diallyl disulfide",
+          "cas_number": "2179-57-9",
+          "pubchem_cid": 16605,
+          "molecular_weight": 146.28,
+          "odor_descriptors": [
+            "garlic",
+            "onion",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "garlic",
+            "sharp"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 38,
+      "ingredient_name": "Ginger Var 38",
+      "scientific_name": "Zingiber officinale cv. 38",
+      "category": "Spice",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 38001,
+          "molecule_name": "Gingerol",
+          "cas_number": "23513-14-6",
+          "pubchem_cid": 442503,
+          "molecular_weight": 294.4,
+          "odor_descriptors": [
+            "spicy",
+            "woody",
+            "pungent"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "burning"
+          ]
+        },
+        {
+          "molecule_id": 38002,
+          "molecule_name": "Shogaol",
+          "cas_number": "555-66-8",
+          "pubchem_cid": 5281832,
+          "molecular_weight": 276.38,
+          "odor_descriptors": [
+            "spicy",
+            "pungent"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "very hot"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 39,
+      "ingredient_name": "Rose Var 39",
+      "scientific_name": "Rosa damascena cv. 39",
+      "category": "Flower",
+      "region_of_origin": "Bulgaria",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 39001,
+          "molecule_name": "Geraniol",
+          "cas_number": "106-24-1",
+          "pubchem_cid": 1546690,
+          "molecular_weight": 154.25,
+          "odor_descriptors": [
+            "sweet",
+            "rose",
+            "floral"
+          ],
+          "flavor_descriptors": [
+            "floral",
+            "rose"
+          ]
+        },
+        {
+          "molecule_id": 39002,
+          "molecule_name": "Phenethyl alcohol",
+          "cas_number": "60-12-8",
+          "pubchem_cid": 6093,
+          "molecular_weight": 122.16,
+          "odor_descriptors": [
+            "floral",
+            "rose",
+            "sweet"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "rose"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 40,
+      "ingredient_name": "Thyme Var 40",
+      "scientific_name": "Thymus vulgaris cv. 40",
+      "category": "Herb",
+      "region_of_origin": "Mediterranean",
+      "num_flavor_molecules": 1,
+      "flavor_molecules": [
+        {
+          "molecule_id": 40001,
+          "molecule_name": "Thymol",
+          "cas_number": "89-83-8",
+          "pubchem_cid": 7029,
+          "molecular_weight": 150.22,
+          "odor_descriptors": [
+            "herbal",
+            "thyme",
+            "medicinal"
+          ],
+          "flavor_descriptors": [
+            "herbal",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 41,
+      "ingredient_name": "Vanilla Var 41",
+      "scientific_name": "Vanilla planifolia cv. 41",
+      "category": "Spice",
+      "region_of_origin": "Mexico",
+      "num_flavor_molecules": 3,
+      "flavor_molecules": [
+        {
+          "molecule_id": 41001,
+          "molecule_name": "Vanillin",
+          "cas_number": "121-33-5",
+          "pubchem_cid": 1224,
+          "molecular_weight": 152.15,
+          "odor_descriptors": [
+            "sweet",
+            "vanilla",
+            "creamy"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "vanilla"
+          ]
+        },
+        {
+          "molecule_id": 41002,
+          "molecule_name": "p-Hydroxybenzaldehyde",
+          "cas_number": "123-08-0",
+          "pubchem_cid": 9135,
+          "molecular_weight": 122.12,
+          "odor_descriptors": [
+            "sweet",
+            "floral",
+            "almond"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "phenolic"
+          ]
+        },
+        {
+          "molecule_id": 41003,
+          "molecule_name": "Guaiacol",
+          "cas_number": "90-05-1",
+          "pubchem_cid": 501,
+          "molecular_weight": 124.14,
+          "odor_descriptors": [
+            "smoky",
+            "spicy",
+            "phenolic"
+          ],
+          "flavor_descriptors": [
+            "smoky",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 42,
+      "ingredient_name": "Peppermint Var 42",
+      "scientific_name": "Mentha x piperita cv. 42",
+      "category": "Herb",
+      "region_of_origin": "Europe",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 42001,
+          "molecule_name": "Menthol",
+          "cas_number": "89-78-1",
+          "pubchem_cid": 16708,
+          "molecular_weight": 156.26,
+          "odor_descriptors": [
+            "mint",
+            "cool",
+            "fresh"
+          ],
+          "flavor_descriptors": [
+            "mint",
+            "cooling",
+            "fresh"
+          ]
+        },
+        {
+          "molecule_id": 42002,
+          "molecule_name": "Menthone",
+          "cas_number": "14073-97-3",
+          "pubchem_cid": 26489,
+          "molecular_weight": 154.25,
+          "odor_descriptors": [
+            "mint",
+            "peppery",
+            "herbal"
+          ],
+          "flavor_descriptors": [
+            "mint",
+            "slightly bitter"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 43,
+      "ingredient_name": "Lemon Var 43",
+      "scientific_name": "Citrus limon cv. 43",
+      "category": "Fruit",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 43001,
+          "molecule_name": "Limonene",
+          "cas_number": "5989-27-5",
+          "pubchem_cid": 440960,
+          "molecular_weight": 136.23,
+          "odor_descriptors": [
+            "citrus",
+            "lemon",
+            "fresh"
+          ],
+          "flavor_descriptors": [
+            "citrus",
+            "lemon"
+          ]
+        },
+        {
+          "molecule_id": 43002,
+          "molecule_name": "Citral",
+          "cas_number": "5392-40-5",
+          "pubchem_cid": 638054,
+          "molecular_weight": 152.23,
+          "odor_descriptors": [
+            "citrus",
+            "lemon",
+            "herbal"
+          ],
+          "flavor_descriptors": [
+            "citrus",
+            "sour"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 44,
+      "ingredient_name": "Cinnamon Var 44",
+      "scientific_name": "Cinnamomum verum cv. 44",
+      "category": "Spice",
+      "region_of_origin": "Sri Lanka",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 44001,
+          "molecule_name": "Cinnamaldehyde",
+          "cas_number": "104-55-2",
+          "pubchem_cid": 637555,
+          "molecular_weight": 132.16,
+          "odor_descriptors": [
+            "spicy",
+            "cinnamon",
+            "sweet"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "sweet"
+          ]
+        },
+        {
+          "molecule_id": 44002,
+          "molecule_name": "Eugenol",
+          "cas_number": "97-53-0",
+          "pubchem_cid": 3358,
+          "molecular_weight": 164.2,
+          "odor_descriptors": [
+            "clove",
+            "spicy",
+            "woody"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "warm"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 45,
+      "ingredient_name": "Apple Var 45",
+      "scientific_name": "Malus domestica cv. 45",
+      "category": "Fruit",
+      "region_of_origin": "Europe",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 45001,
+          "molecule_name": "Isoamyl acetate",
+          "cas_number": "123-92-2",
+          "pubchem_cid": 31321,
+          "molecular_weight": 130.18,
+          "odor_descriptors": [
+            "sweet",
+            "banana",
+            "fruity"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "fruity"
+          ]
+        },
+        {
+          "molecule_id": 45002,
+          "molecule_name": "Ethyl butyrate",
+          "cas_number": "105-54-4",
+          "pubchem_cid": 7807,
+          "molecular_weight": 116.16,
+          "odor_descriptors": [
+            "sweet",
+            "apple",
+            "fruity"
+          ],
+          "flavor_descriptors": [
+            "fruity",
+            "pineapple"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 46,
+      "ingredient_name": "Coffee Var 46",
+      "scientific_name": "Coffea arabica cv. 46",
+      "category": "Beverage",
+      "region_of_origin": "Ethiopia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 46001,
+          "molecule_name": "Caffeine",
+          "cas_number": "58-08-2",
+          "pubchem_cid": 2565,
+          "molecular_weight": 194.19,
+          "odor_descriptors": [
+            "odorless"
+          ],
+          "flavor_descriptors": [
+            "bitter"
+          ]
+        },
+        {
+          "molecule_id": 46002,
+          "molecule_name": "2-Furfurylthiol",
+          "cas_number": "98-02-2",
+          "pubchem_cid": 7409,
+          "molecular_weight": 114.17,
+          "odor_descriptors": [
+            "roasted",
+            "coffee",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "roasted",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 47,
+      "ingredient_name": "Garlic Var 47",
+      "scientific_name": "Allium sativum cv. 47",
+      "category": "Allium",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 47001,
+          "molecule_name": "Allicin",
+          "cas_number": "539-86-6",
+          "pubchem_cid": 65083,
+          "molecular_weight": 162.27,
+          "odor_descriptors": [
+            "pungent",
+            "garlic",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "garlic",
+            "hot"
+          ]
+        },
+        {
+          "molecule_id": 47002,
+          "molecule_name": "Diallyl disulfide",
+          "cas_number": "2179-57-9",
+          "pubchem_cid": 16615,
+          "molecular_weight": 146.28,
+          "odor_descriptors": [
+            "garlic",
+            "onion",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "garlic",
+            "sharp"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 48,
+      "ingredient_name": "Ginger Var 48",
+      "scientific_name": "Zingiber officinale cv. 48",
+      "category": "Spice",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 48001,
+          "molecule_name": "Gingerol",
+          "cas_number": "23513-14-6",
+          "pubchem_cid": 442513,
+          "molecular_weight": 294.4,
+          "odor_descriptors": [
+            "spicy",
+            "woody",
+            "pungent"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "burning"
+          ]
+        },
+        {
+          "molecule_id": 48002,
+          "molecule_name": "Shogaol",
+          "cas_number": "555-66-8",
+          "pubchem_cid": 5281842,
+          "molecular_weight": 276.38,
+          "odor_descriptors": [
+            "spicy",
+            "pungent"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "very hot"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 49,
+      "ingredient_name": "Rose Var 49",
+      "scientific_name": "Rosa damascena cv. 49",
+      "category": "Flower",
+      "region_of_origin": "Bulgaria",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 49001,
+          "molecule_name": "Geraniol",
+          "cas_number": "106-24-1",
+          "pubchem_cid": 1546700,
+          "molecular_weight": 154.25,
+          "odor_descriptors": [
+            "sweet",
+            "rose",
+            "floral"
+          ],
+          "flavor_descriptors": [
+            "floral",
+            "rose"
+          ]
+        },
+        {
+          "molecule_id": 49002,
+          "molecule_name": "Phenethyl alcohol",
+          "cas_number": "60-12-8",
+          "pubchem_cid": 6103,
+          "molecular_weight": 122.16,
+          "odor_descriptors": [
+            "floral",
+            "rose",
+            "sweet"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "rose"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 50,
+      "ingredient_name": "Thyme Var 50",
+      "scientific_name": "Thymus vulgaris cv. 50",
+      "category": "Herb",
+      "region_of_origin": "Mediterranean",
+      "num_flavor_molecules": 1,
+      "flavor_molecules": [
+        {
+          "molecule_id": 50001,
+          "molecule_name": "Thymol",
+          "cas_number": "89-83-8",
+          "pubchem_cid": 7039,
+          "molecular_weight": 150.22,
+          "odor_descriptors": [
+            "herbal",
+            "thyme",
+            "medicinal"
+          ],
+          "flavor_descriptors": [
+            "herbal",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 51,
+      "ingredient_name": "Vanilla Var 51",
+      "scientific_name": "Vanilla planifolia cv. 51",
+      "category": "Spice",
+      "region_of_origin": "Mexico",
+      "num_flavor_molecules": 3,
+      "flavor_molecules": [
+        {
+          "molecule_id": 51001,
+          "molecule_name": "Vanillin",
+          "cas_number": "121-33-5",
+          "pubchem_cid": 1234,
+          "molecular_weight": 152.15,
+          "odor_descriptors": [
+            "sweet",
+            "vanilla",
+            "creamy"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "vanilla"
+          ]
+        },
+        {
+          "molecule_id": 51002,
+          "molecule_name": "p-Hydroxybenzaldehyde",
+          "cas_number": "123-08-0",
+          "pubchem_cid": 9145,
+          "molecular_weight": 122.12,
+          "odor_descriptors": [
+            "sweet",
+            "floral",
+            "almond"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "phenolic"
+          ]
+        },
+        {
+          "molecule_id": 51003,
+          "molecule_name": "Guaiacol",
+          "cas_number": "90-05-1",
+          "pubchem_cid": 511,
+          "molecular_weight": 124.14,
+          "odor_descriptors": [
+            "smoky",
+            "spicy",
+            "phenolic"
+          ],
+          "flavor_descriptors": [
+            "smoky",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 52,
+      "ingredient_name": "Peppermint Var 52",
+      "scientific_name": "Mentha x piperita cv. 52",
+      "category": "Herb",
+      "region_of_origin": "Europe",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 52001,
+          "molecule_name": "Menthol",
+          "cas_number": "89-78-1",
+          "pubchem_cid": 16718,
+          "molecular_weight": 156.26,
+          "odor_descriptors": [
+            "mint",
+            "cool",
+            "fresh"
+          ],
+          "flavor_descriptors": [
+            "mint",
+            "cooling",
+            "fresh"
+          ]
+        },
+        {
+          "molecule_id": 52002,
+          "molecule_name": "Menthone",
+          "cas_number": "14073-97-3",
+          "pubchem_cid": 26499,
+          "molecular_weight": 154.25,
+          "odor_descriptors": [
+            "mint",
+            "peppery",
+            "herbal"
+          ],
+          "flavor_descriptors": [
+            "mint",
+            "slightly bitter"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 53,
+      "ingredient_name": "Lemon Var 53",
+      "scientific_name": "Citrus limon cv. 53",
+      "category": "Fruit",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 53001,
+          "molecule_name": "Limonene",
+          "cas_number": "5989-27-5",
+          "pubchem_cid": 440970,
+          "molecular_weight": 136.23,
+          "odor_descriptors": [
+            "citrus",
+            "lemon",
+            "fresh"
+          ],
+          "flavor_descriptors": [
+            "citrus",
+            "lemon"
+          ]
+        },
+        {
+          "molecule_id": 53002,
+          "molecule_name": "Citral",
+          "cas_number": "5392-40-5",
+          "pubchem_cid": 638064,
+          "molecular_weight": 152.23,
+          "odor_descriptors": [
+            "citrus",
+            "lemon",
+            "herbal"
+          ],
+          "flavor_descriptors": [
+            "citrus",
+            "sour"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 54,
+      "ingredient_name": "Cinnamon Var 54",
+      "scientific_name": "Cinnamomum verum cv. 54",
+      "category": "Spice",
+      "region_of_origin": "Sri Lanka",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 54001,
+          "molecule_name": "Cinnamaldehyde",
+          "cas_number": "104-55-2",
+          "pubchem_cid": 637565,
+          "molecular_weight": 132.16,
+          "odor_descriptors": [
+            "spicy",
+            "cinnamon",
+            "sweet"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "sweet"
+          ]
+        },
+        {
+          "molecule_id": 54002,
+          "molecule_name": "Eugenol",
+          "cas_number": "97-53-0",
+          "pubchem_cid": 3368,
+          "molecular_weight": 164.2,
+          "odor_descriptors": [
+            "clove",
+            "spicy",
+            "woody"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "warm"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 55,
+      "ingredient_name": "Apple Var 55",
+      "scientific_name": "Malus domestica cv. 55",
+      "category": "Fruit",
+      "region_of_origin": "Europe",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 55001,
+          "molecule_name": "Isoamyl acetate",
+          "cas_number": "123-92-2",
+          "pubchem_cid": 31331,
+          "molecular_weight": 130.18,
+          "odor_descriptors": [
+            "sweet",
+            "banana",
+            "fruity"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "fruity"
+          ]
+        },
+        {
+          "molecule_id": 55002,
+          "molecule_name": "Ethyl butyrate",
+          "cas_number": "105-54-4",
+          "pubchem_cid": 7817,
+          "molecular_weight": 116.16,
+          "odor_descriptors": [
+            "sweet",
+            "apple",
+            "fruity"
+          ],
+          "flavor_descriptors": [
+            "fruity",
+            "pineapple"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 56,
+      "ingredient_name": "Coffee Var 56",
+      "scientific_name": "Coffea arabica cv. 56",
+      "category": "Beverage",
+      "region_of_origin": "Ethiopia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 56001,
+          "molecule_name": "Caffeine",
+          "cas_number": "58-08-2",
+          "pubchem_cid": 2575,
+          "molecular_weight": 194.19,
+          "odor_descriptors": [
+            "odorless"
+          ],
+          "flavor_descriptors": [
+            "bitter"
+          ]
+        },
+        {
+          "molecule_id": 56002,
+          "molecule_name": "2-Furfurylthiol",
+          "cas_number": "98-02-2",
+          "pubchem_cid": 7419,
+          "molecular_weight": 114.17,
+          "odor_descriptors": [
+            "roasted",
+            "coffee",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "roasted",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 57,
+      "ingredient_name": "Garlic Var 57",
+      "scientific_name": "Allium sativum cv. 57",
+      "category": "Allium",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 57001,
+          "molecule_name": "Allicin",
+          "cas_number": "539-86-6",
+          "pubchem_cid": 65093,
+          "molecular_weight": 162.27,
+          "odor_descriptors": [
+            "pungent",
+            "garlic",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "garlic",
+            "hot"
+          ]
+        },
+        {
+          "molecule_id": 57002,
+          "molecule_name": "Diallyl disulfide",
+          "cas_number": "2179-57-9",
+          "pubchem_cid": 16625,
+          "molecular_weight": 146.28,
+          "odor_descriptors": [
+            "garlic",
+            "onion",
+            "sulfurous"
+          ],
+          "flavor_descriptors": [
+            "garlic",
+            "sharp"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 58,
+      "ingredient_name": "Ginger Var 58",
+      "scientific_name": "Zingiber officinale cv. 58",
+      "category": "Spice",
+      "region_of_origin": "Asia",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 58001,
+          "molecule_name": "Gingerol",
+          "cas_number": "23513-14-6",
+          "pubchem_cid": 442523,
+          "molecular_weight": 294.4,
+          "odor_descriptors": [
+            "spicy",
+            "woody",
+            "pungent"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "burning"
+          ]
+        },
+        {
+          "molecule_id": 58002,
+          "molecule_name": "Shogaol",
+          "cas_number": "555-66-8",
+          "pubchem_cid": 5281852,
+          "molecular_weight": 276.38,
+          "odor_descriptors": [
+            "spicy",
+            "pungent"
+          ],
+          "flavor_descriptors": [
+            "spicy",
+            "very hot"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 59,
+      "ingredient_name": "Rose Var 59",
+      "scientific_name": "Rosa damascena cv. 59",
+      "category": "Flower",
+      "region_of_origin": "Bulgaria",
+      "num_flavor_molecules": 2,
+      "flavor_molecules": [
+        {
+          "molecule_id": 59001,
+          "molecule_name": "Geraniol",
+          "cas_number": "106-24-1",
+          "pubchem_cid": 1546710,
+          "molecular_weight": 154.25,
+          "odor_descriptors": [
+            "sweet",
+            "rose",
+            "floral"
+          ],
+          "flavor_descriptors": [
+            "floral",
+            "rose"
+          ]
+        },
+        {
+          "molecule_id": 59002,
+          "molecule_name": "Phenethyl alcohol",
+          "cas_number": "60-12-8",
+          "pubchem_cid": 6113,
+          "molecular_weight": 122.16,
+          "odor_descriptors": [
+            "floral",
+            "rose",
+            "sweet"
+          ],
+          "flavor_descriptors": [
+            "sweet",
+            "rose"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient_id": 60,
+      "ingredient_name": "Thyme Var 60",
+      "scientific_name": "Thymus vulgaris cv. 60",
+      "category": "Herb",
+      "region_of_origin": "Mediterranean",
+      "num_flavor_molecules": 1,
+      "flavor_molecules": [
+        {
+          "molecule_id": 60001,
+          "molecule_name": "Thymol",
+          "cas_number": "89-83-8",
+          "pubchem_cid": 7049,
+          "molecular_weight": 150.22,
+          "odor_descriptors": [
+            "herbal",
+            "thyme",
+            "medicinal"
+          ],
+          "flavor_descriptors": [
+            "herbal",
+            "spicy"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+canonical_name,description,source_dataset,evidence_reference,version,timestamp,function_type,id:ID,confidence_score:float,:LABEL
+TRPM8,Biological receptor target (affinity: 10.00 nM),FSBI-DB,cef5caed-a81b-508d-bfad-3d271765333c,1.0,2026-07-01T04:10:31Z,Receptor Target,03961d89-08d4-5b2c-9534-95b24b3fb28e,1.0,FunctionalRole
+TRPV1,Biological receptor target (affinity: 12.50 nM),FSBI-DB,631c2a42-9dfd-5950-88dc-1ceba62bfaab,1.0,2026-07-01T04:10:31Z,Receptor Target,594b470a-43e0-5736-9af9-85194d213d3c,1.0,FunctionalRole
+TAS1R2+TAS1R3,Biological receptor target (affinity: 15.00 nM),FSBI-DB,b2783d30-c435-5706-919b-7d7c0f1ba637,1.0,2026-07-01T04:10:31Z,Receptor Target,8ec41dd0-d3c6-5383-81b3-2a7fc7d53cbb,1.0,FunctionalRole
+TAS2R38,Biological receptor target (affinity: 17.50 nM),FSBI-DB,beaedb02-9d2d-5c80-a3a2-f42d1876cf22,1.0,2026-07-01T04:10:31Z,Receptor Target,f907ba68-8556-5e81-9297-f800b4f2663a,1.0,FunctionalRole
+OR51M1,Biological receptor target (affinity: 20.00 nM),FSBI-DB,2fdf00ed-bc62-52d2-950a-874112827a18,1.0,2026-07-01T04:10:31Z,Receptor Target,87714135-a35a-5784-899f-90268ff24525,1.0,FunctionalRole
+OR1A1,Biological receptor target (affinity: 22.50 nM),FSBI-DB,f9d383e4-07c3-57d9-b80a-946d8d250894,1.0,2026-07-01T04:10:31Z,Receptor Target,9fddfd0c-1866-5c75-9474-1854667a21f5,1.0,FunctionalRole
+TRPA1,Biological receptor target (affinity: 25.00 nM),FSBI-DB,b845ce35-b046-5963-a4df-a1d8226df340,1.0,2026-07-01T04:10:31Z,Receptor Target,d63c32dd-e3ea-506f-980d-e891485faf51,1.0,FunctionalRole
+Emulsifier,Food formulation functional role,FooDB,e933f8dc-e357-5646-9ae9-d0ec684df7ae,1.0,2026-07-01T04:10:31Z,Formulation Role,be1126df-d8e3-5e10-bd02-a2cdeb4e2943,1.0,FunctionalRole
+Binder,Food formulation functional role,FooDB,e933f8dc-e357-5646-9ae9-d0ec684df7ae,1.0,2026-07-01T04:10:31Z,Formulation Role,40340aaf-5713-59ca-925f-e34d40d84c0b,1.0,FunctionalRole
+Protein Enricher,Food formulation functional role,FooDB,e933f8dc-e357-5646-9ae9-d0ec684df7ae,1.0,2026-07-01T04:10:31Z,Formulation Role,2962de65-4a49-5887-8789-ed39c5cecba1,1.0,FunctionalRole
+Thickener,Food formulation functional role,FooDB,59e1034a-a5d6-5b9a-a536-d0b93fee8457,1.0,2026-07-01T04:10:31Z,Formulation Role,f2b06670-b3fa-5c0a-a983-4596a19eff8b,1.0,FunctionalRole
+Stabilizer,Food formulation functional role,FooDB,59e1034a-a5d6-5b9a-a536-d0b93fee8457,1.0,2026-07-01T04:10:31Z,Formulation Role,c9bde968-0c34-56db-9341-2067b389df9f,1.0,FunctionalRole
+Acidulant,Food formulation functional role,FooDB,9c3ee032-f2ab-5203-8230-9f6617ed0df3,1.0,2026-07-01T04:10:31Z,Formulation Role,4046fb76-cfaa-58ae-b9c6-c795cb02b33f,1.0,FunctionalRole
+Preservative,Food formulation functional role,FooDB,9c3ee032-f2ab-5203-8230-9f6617ed0df3,1.0,2026-07-01T04:10:31Z,Formulation Role,d1012d47-4cfe-5015-8205-054236ea328c,1.0,FunctionalRole
+Flavoring,Food formulation functional role,FooDB,9c3ee032-f2ab-5203-8230-9f6617ed0df3,1.0,2026-07-01T04:10:31Z,Formulation Role,f635bb77-89bd-5f1b-8614-0714ed85b530,1.0,FunctionalRole
+Gelling Agent,Food formulation functional role,FooDB,ff4be9c2-8868-52a2-83c4-30f486c4fffd,1.0,2026-07-01T04:10:31Z,Formulation Role,a53bf738-5fd6-56ea-b9c2-47560f1f7225,1.0,FunctionalRole
+Release Agent,Food formulation functional role,FooDB,f8fe026e-8847-537c-8b3a-c4117412b37b,1.0,2026-07-01T04:10:31Z,Formulation Role,7f060a82-4f40-5889-a27c-c688a3872f8f,1.0,FunctionalRole
+Colour,Codex functional class of additives,Codex GSFA,a832c623-f04f-57fc-bd16-7470caefc686,1.0,2026-07-01T04:10:31Z,Codex Additive Class,00968c0b-1aac-58e3-a2a3-b77a2b4d1688,1.0,FunctionalRole
+Acidity regulator,Codex functional class of additives,Codex GSFA,c8f09d8b-fe82-52b9-b14f-ee300b8d4ace,1.0,2026-07-01T04:10:31Z,Codex Additive Class,611de385-0685-5839-9161-2265f677607d,1.0,FunctionalRole

@@ -1,0 +1,62 @@
+id,canonical_name,description,source_dataset,confidence_score,evidence_reference,version,timestamp,scientific_name,category
+e68be598-315b-5930-8afe-f33451e3eb2e,Vanilla,"Category: Spice, Origin: Mexico",FlavorDB,1.0,c540c7f9-b130-58cf-b87c-e49f2ed34d64,1.0,2026-07-01T04:10:31Z,Vanilla planifolia,Spice
+77411220-6ccc-5975-ad9d-8fba1c0c66e3,Peppermint,"Category: Herb, Origin: Europe",FlavorDB,1.0,3cd10ec9-fc78-596e-8f9d-1b0ba616bfd1,1.0,2026-07-01T04:10:31Z,Mentha x piperita,Herb
+0b5f5409-9ee2-5708-9da9-b6b44f11bd99,Lemon,"Category: Fruit, Origin: Asia",FlavorDB,1.0,6f52d96e-f833-5bbb-89b0-83478b7c350b,1.0,2026-07-01T04:10:31Z,Citrus limon,Fruit
+e1e496a9-dbec-571a-88bd-589934af16d3,Cinnamon,"Category: Spice, Origin: Sri Lanka",FlavorDB,1.0,7731c069-0f79-5de2-a798-9b74b10e4beb,1.0,2026-07-01T04:10:31Z,Cinnamomum verum,Spice
+98e4fd42-d687-5ed5-998d-26881331861f,Apple,"Category: Fruit, Origin: Europe",FlavorDB,1.0,fbcf68cc-d8c4-5938-a978-6ebe77874fec,1.0,2026-07-01T04:10:31Z,Malus domestica,Fruit
+437dbb3e-0793-5169-8990-74cd72beac60,Coffee,"Category: Beverage, Origin: Ethiopia",FlavorDB,1.0,87d6dea4-b63a-5c75-88b3-918d218e18b2,1.0,2026-07-01T04:10:31Z,Coffea arabica,Beverage
+8c9b712f-a216-5514-9741-1171bbec9c76,Garlic,"Category: Allium, Origin: Asia",FlavorDB,1.0,3a4f8c1f-a512-583c-bdcf-774b4ba71748,1.0,2026-07-01T04:10:31Z,Allium sativum,Allium
+141c3986-aa68-562a-a206-24c9ba243922,Ginger,"Category: Spice, Origin: Asia",FlavorDB,1.0,646e89e9-2768-5ea0-bfb8-89d84640b95b,1.0,2026-07-01T04:10:31Z,Zingiber officinale,Spice
+802554bf-5d55-572a-ad16-e94734ffbe27,Rose,"Category: Flower, Origin: Bulgaria",FlavorDB,1.0,b879310b-38af-5651-8b82-fdc665dac295,1.0,2026-07-01T04:10:31Z,Rosa damascena,Flower
+603c3bfb-9d69-591d-96e4-148e4821ecd2,Thyme,"Category: Herb, Origin: Mediterranean",FlavorDB,1.0,b4361add-fcb8-57e0-8371-d673b23281d0,1.0,2026-07-01T04:10:31Z,Thymus vulgaris,Herb
+bf93a6ea-5b26-5b90-8add-84fec6a49d1d,Vanilla Var 11,"Category: Spice, Origin: Mexico",FlavorDB,1.0,03e44f16-d57c-5789-97e3-e5864e4113dd,1.0,2026-07-01T04:10:31Z,Vanilla planifolia cv. 11,Spice
+267e43b5-163f-53a8-8f7d-e62ddd05722e,Peppermint Var 12,"Category: Herb, Origin: Europe",FlavorDB,1.0,53c82f65-a44c-5b98-a001-ed21cd666ef0,1.0,2026-07-01T04:10:31Z,Mentha x piperita cv. 12,Herb
+9d43cdf3-b8ad-5061-aed4-64a2dd49a681,Lemon Var 13,"Category: Fruit, Origin: Asia",FlavorDB,1.0,fee5682b-bbeb-58fd-9a0e-3c7cd3fd2ad9,1.0,2026-07-01T04:10:31Z,Citrus limon cv. 13,Fruit
+038db999-fc22-5989-9009-52c13a6d682e,Cinnamon Var 14,"Category: Spice, Origin: Sri Lanka",FlavorDB,1.0,6c7a53a3-615d-536d-a3f0-34cb7acfd187,1.0,2026-07-01T04:10:31Z,Cinnamomum verum cv. 14,Spice
+a7a60be4-d1a4-5a5a-b76d-7e701699c83b,Apple Var 15,"Category: Fruit, Origin: Europe",FlavorDB,1.0,f4ab89f7-b228-5d99-85ff-6b57bd2233e2,1.0,2026-07-01T04:10:31Z,Malus domestica cv. 15,Fruit
+9440d083-c945-5347-ae05-be7af02a8c98,Coffee Var 16,"Category: Beverage, Origin: Ethiopia",FlavorDB,1.0,81643a7e-23e4-552f-ad31-1312e10221c5,1.0,2026-07-01T04:10:31Z,Coffea arabica cv. 16,Beverage
+666d7fc1-2a79-5281-aab6-7f7203a58931,Garlic Var 17,"Category: Allium, Origin: Asia",FlavorDB,1.0,fb22b74a-179c-5405-a45d-2292fa328ef2,1.0,2026-07-01T04:10:31Z,Allium sativum cv. 17,Allium
+45ab270d-0fe8-5a6e-b540-41a752acb0c2,Ginger Var 18,"Category: Spice, Origin: Asia",FlavorDB,1.0,34074979-5026-530d-a9eb-953d8db4bb14,1.0,2026-07-01T04:10:31Z,Zingiber officinale cv. 18,Spice
+eca3c6b3-b020-582b-b15d-9d7e071b304c,Rose Var 19,"Category: Flower, Origin: Bulgaria",FlavorDB,1.0,d8cba798-23af-5a08-951a-d9a84a589245,1.0,2026-07-01T04:10:31Z,Rosa damascena cv. 19,Flower
+15ec6025-55d2-5afd-9ec3-2554bff5b427,Thyme Var 20,"Category: Herb, Origin: Mediterranean",FlavorDB,1.0,8add0864-3d8f-5809-b096-c30b567a56df,1.0,2026-07-01T04:10:31Z,Thymus vulgaris cv. 20,Herb
+bc7d8c66-be99-5108-aa6c-766286a149ff,Pea protein isolate,Food category: Legumes and Legume Products,USDA FoodData Central,1.0,896ef8ec-360c-5f58-9aa8-cd46f076122b,1.0,2026-07-01T04:10:31Z,,Legumes and Legume Products
+7bcd230f-918f-5811-ae5e-e90aaf0ffedc,"Whey protein concentrate, dry",Food category: Dairy and Egg Products,USDA FoodData Central,1.0,2d021dd9-f0b9-564a-952c-22c1045e9451,1.0,2026-07-01T04:10:31Z,,Dairy and Egg Products
+a392f5b8-cb93-51f8-a062-1a79e40228a1,Soy protein isolate,Food category: Legumes and Legume Products,USDA FoodData Central,1.0,95f6928e-d729-5d5d-aadf-727b7071a892,1.0,2026-07-01T04:10:31Z,,Legumes and Legume Products
+5b108c11-912b-5dd6-a50a-e95ecefbab84,"Citric acid, food grade",Food category: Additives,USDA FoodData Central,1.0,99586278-6e7a-534a-97de-135cc35de945,1.0,2026-07-01T04:10:31Z,,Additives
+4eb4307b-5dd1-55cd-8bad-35528f26bb7e,Xanthan gum,Food category: Gums and Stabilizers,USDA FoodData Central,1.0,fec0bf06-d37f-5b9a-bd50-659d68b1d34d,1.0,2026-07-01T04:10:31Z,,Gums and Stabilizers
+d41fe28a-290a-500b-96e9-fc04a8a421e9,"Oat Bran, raw",Food category: Grains,USDA FoodData Central,1.0,78b7aee9-3940-586c-b2a2-6cdf9cdf338e,1.0,2026-07-01T04:10:31Z,,Grains
+c3bfd40d-881b-596b-973c-b38405d8247a,"Wheat Flour, white",Food category: Grains,USDA FoodData Central,1.0,c70c4a76-b6f9-5229-a46f-fefe4dacbfe1,1.0,2026-07-01T04:10:31Z,,Grains
+e9331e35-7a7d-5fe8-94d1-0f567e74965c,"Cocoa Powder, unsweetened",Food category: Cocoa Products,USDA FoodData Central,1.0,114c42c7-213b-5e33-8f0c-b8b2ba53ffcb,1.0,2026-07-01T04:10:31Z,,Cocoa Products
+55b111ef-5c94-521c-aa48-5d24aecc2cfc,"Whole Milk, liquid",Food category: Dairy Products,USDA FoodData Central,1.0,5d4c1837-776d-5bab-802d-34568a3fbc81,1.0,2026-07-01T04:10:31Z,,Dairy Products
+aee652f6-1ce8-5879-b760-26abfe3b14a9,"Sugar, white granulated",Food category: Sweets,USDA FoodData Central,1.0,068a521d-2350-54b8-b1f4-2058dbc2616a,1.0,2026-07-01T04:10:31Z,,Sweets
+021e0728-c479-5413-92da-d99d677ee580,Pea protein isolate Grade 10,Food category: Legumes and Legume Products,USDA FoodData Central,1.0,7147ce3c-b4d3-5298-a022-e6406e0bb514,1.0,2026-07-01T04:10:31Z,,Legumes and Legume Products
+4727978d-c009-5e37-8f60-27f4b7e9a2e8,"Whey protein concentrate, dry Grade 11",Food category: Dairy and Egg Products,USDA FoodData Central,1.0,779e5f66-4c1d-5891-843c-947aefd04eb1,1.0,2026-07-01T04:10:31Z,,Dairy and Egg Products
+8034ac6c-8db9-5082-90a4-a72b53e23ef0,Soy protein isolate Grade 12,Food category: Legumes and Legume Products,USDA FoodData Central,1.0,dc6be1e2-03e9-596f-8186-ce12724af71a,1.0,2026-07-01T04:10:31Z,,Legumes and Legume Products
+db923242-9ddb-5eb7-a933-7416e8638e64,"Citric acid, food grade Grade 13",Food category: Additives,USDA FoodData Central,1.0,1febf2db-a5a5-5552-97d4-d99fb99fc28b,1.0,2026-07-01T04:10:31Z,,Additives
+aef59b4a-d8b7-54ef-8deb-1a53c73dd6b7,Xanthan gum Grade 14,Food category: Gums and Stabilizers,USDA FoodData Central,1.0,7b65750a-3f9c-5ad7-9c41-69d450dc0c3e,1.0,2026-07-01T04:10:31Z,,Gums and Stabilizers
+c559987d-ab84-5e89-969d-583e6a598617,"Oat Bran, raw Grade 15",Food category: Grains,USDA FoodData Central,1.0,9755b719-7274-5eba-845e-132dbd7b7560,1.0,2026-07-01T04:10:31Z,,Grains
+d016f945-5c5d-59e5-98c7-b3bfaccbb58d,"Wheat Flour, white Grade 16",Food category: Grains,USDA FoodData Central,1.0,dbe6d641-0c26-5617-a799-2b324b6a8c41,1.0,2026-07-01T04:10:31Z,,Grains
+b34f5911-d0b0-56b3-923f-c16124f32b5d,"Cocoa Powder, unsweetened Grade 17",Food category: Cocoa Products,USDA FoodData Central,1.0,1885471d-5cdb-5349-8b2d-9f9e4aef6a0e,1.0,2026-07-01T04:10:31Z,,Cocoa Products
+51205812-500c-5e52-acc7-caebd2d550f4,"Whole Milk, liquid Grade 18",Food category: Dairy Products,USDA FoodData Central,1.0,80c2ebc8-b6f0-5807-b6e5-698a1ef6d89f,1.0,2026-07-01T04:10:31Z,,Dairy Products
+0052b729-2844-536f-a8e0-86a4c9576a01,"Sugar, white granulated Grade 19",Food category: Sweets,USDA FoodData Central,1.0,3d3a53b0-c4e5-5d4f-8131-b38e5e6a0ada,1.0,2026-07-01T04:10:31Z,,Sweets
+f5b78a74-4f49-57f9-975b-ecbf389827d3,Citric Acid,FooDB ingredient item,FooDB,1.0,9c3ee032-f2ab-5203-8230-9f6617ed0df3,1.0,2026-07-01T04:10:31Z,,
+56d021aa-bf52-59e2-9539-8a300a25e58f,Sodium Alginate,FooDB ingredient item,FooDB,1.0,ff4be9c2-8868-52a2-83c4-30f486c4fffd,1.0,2026-07-01T04:10:31Z,,
+ad6e2ea3-8c40-57a0-8036-7ed204ae521a,Lecithin,FooDB ingredient item,FooDB,1.0,f8fe026e-8847-537c-8b3a-c4117412b37b,1.0,2026-07-01T04:10:31Z,,
+a6318c3a-32f0-5ede-a712-a7bc3f35c50d,Pectin,FooDB ingredient item,FooDB,1.0,45b5a6fb-5afa-5f90-a264-198e145aa51f,1.0,2026-07-01T04:10:31Z,,
+f2d4978c-56b9-5621-af83-a6b0ad7d837b,Soy Protein Isolate - Type 6,FooDB ingredient item,FooDB,1.0,44ce4392-6d44-5cd8-a541-4bdddf7d1d0b,1.0,2026-07-01T04:10:31Z,,
+c200a6d3-5aa1-5bc6-a971-2d1e9cae9d1c,Xanthan Gum - Type 7,FooDB ingredient item,FooDB,1.0,1c14cd6d-e28f-5dc7-8a0c-03b24b7f4f1d,1.0,2026-07-01T04:10:31Z,,
+5b66a364-9f78-5ad7-95c1-5b2b1a95e07d,Citric Acid - Type 8,FooDB ingredient item,FooDB,1.0,a58231ac-d808-5f23-8b5d-5a8c10544b1a,1.0,2026-07-01T04:10:31Z,,
+0b1d8cc8-d198-5716-8768-4ef29877ef8c,Sodium Alginate - Type 9,FooDB ingredient item,FooDB,1.0,7569769b-64b1-56e9-9fae-351d92b02b7c,1.0,2026-07-01T04:10:31Z,,
+ddcb8dec-ed37-5c8d-9d66-795620bc7d61,Lecithin - Type 10,FooDB ingredient item,FooDB,1.0,057df6ac-d26a-5b82-89eb-fef954fec668,1.0,2026-07-01T04:10:31Z,,
+8bf99301-c729-5382-a96a-55dcad38c379,Pectin - Type 11,FooDB ingredient item,FooDB,1.0,dd73ee9c-e75d-56ae-892f-f5b947a753e4,1.0,2026-07-01T04:10:31Z,,
+39eba5c4-5ce9-52ee-b002-88a9848a3321,Lecithin - Type 22,FooDB ingredient item,FooDB,1.0,0a0bf870-fa06-50c5-9806-fed60b4f9f0f,1.0,2026-07-01T04:10:31Z,,
+02840e8b-f2c8-591f-8602-918874ad5886,Pectin - Type 23,FooDB ingredient item,FooDB,1.0,12975734-b07f-55c8-8dc8-493809fb80c8,1.0,2026-07-01T04:10:31Z,,
+e885d2bd-9f29-558a-870a-674e0499b58c,Lecithin - Type 34,FooDB ingredient item,FooDB,1.0,f59b9025-d22c-5d32-94c9-2ac1772dc59f,1.0,2026-07-01T04:10:31Z,,
+965e0986-a133-5749-bb00-bbe163032317,Whey Protein,Recipe constituent (role: protein source),Recipe1M+,1.0,02c77f2f-ebe8-5e4b-860c-97590004d594,1.0,2026-07-01T04:10:31Z,,
+c2da3ecf-d420-557f-87cf-a7b667c8ee77,Pea Protein,Recipe constituent (role: protein source),Recipe1M+,1.0,02c77f2f-ebe8-5e4b-860c-97590004d594,1.0,2026-07-01T04:10:31Z,,
+00b493de-634a-54eb-812c-bd83b84d2415,Sugar,Recipe constituent (role: sweetener),Recipe1M+,1.0,02c77f2f-ebe8-5e4b-860c-97590004d594,1.0,2026-07-01T04:10:31Z,,
+ea51d564-6144-54db-8fa8-6c41c233192f,Water,Recipe constituent (role: solvent),Recipe1M+,1.0,1da27245-c900-5453-97d0-24d61db9c9ea,1.0,2026-07-01T04:10:31Z,,
+88965383-30c2-509d-a396-fb6363c6d3da,Cocoa Powder,Recipe constituent (role: flavor),Recipe1M+,1.0,dfdb7b7b-5d62-5c09-b949-baf004440652,1.0,2026-07-01T04:10:31Z,,
+0065901f-40bd-5a13-b51a-5e00211e5fda,Flavoring,Recipe constituent (role: aroma),Recipe1M+,1.0,b15e7484-5d67-5416-ae52-0f2334e1f0df,1.0,2026-07-01T04:10:31Z,,
+fc12368e-61af-5293-84d7-27d661c1630b,Curcumin,"Food additive (INS: 100(i), E-Number: E100)",Codex GSFA,1.0,a832c623-f04f-57fc-bd16-7470caefc686,1.0,2026-07-01T04:10:31Z,,Food Additive
+2cc4cf56-c61f-5da3-be42-484efe133f3d,Sorbic acid,"Food additive (INS: 200, E-Number: E200)",Codex GSFA,1.0,54d206f6-c9df-5ead-aace-cf5d9145d841,1.0,2026-07-01T04:10:31Z,,Food Additive

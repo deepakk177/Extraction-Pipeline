@@ -1,0 +1,14 @@
+Dataset Name,Domain,Official Source,Official Download Link,License,Data Format,Sample Size Downloaded,Complete Dataset Available (Yes/No),Reason for Selecting
+FlavorDB,Flavor Intelligence,IIITD Cosylab,https://cosylab.iiitd.edu.in/flavordb/,CC BY-NC-SA 3.0,JSON,60 ingredients,No (API is deprecated; scraped local samples),Standard database mapping flavor molecules to ingredients and descriptors.
+FSBI-DB,Flavor Intelligence,Food Systems Biology Database,https://cosylab.iiitd.edu.in/fsbidb/,CC BY-NC-SA 3.0,TSV,60 associations,No,Essential for systems biology flavor-target protein associations.
+USDA FoodData Central,Nutrition,USDA Agricultural Research Service,https://fdc.nal.usda.gov/,Public Domain (US),JSON,60 food items,Yes,Gold standard for macro/micronutrient profile references.
+Open Food Facts,Nutrition,Open Food Facts Consortium,https://world.openfoodfacts.org,ODbL 1.0,JSON,60 products,Yes (via complete dump),Rich commercial ingredient list and brand mappings.
+FooDB,Ingredient Functionality,The Food Database Consortium,https://foodb.ca,CC BY-NC 4.0,JSON/CSV,60 ingredients,Yes,Provides detailed ingredient functionality and chemical properties.
+Recipe1M+,Product Knowledge,MIT CSAIL,http://pic2recipe.csail.mit.edu/,Academic Use Only,JSON,120 formulations,Yes,Large-scale recipe composition and step sequences.
+RecipeDB,Product Knowledge,IIITD Cosylab,https://cosylab.iiitd.edu.in/recipedb/,CC BY-NC-SA 3.0,JSON,80 recipes,Yes,Detailed preparation sequence and culinary ingredient metrics.
+RecipeNLG,Product Knowledge,Poznan University of Technology,https://recipenlg.cs.put.poznan.pl/,CC BY-SA 4.0,CSV,50 recipes,Yes,Natural language recipe descriptions for unstructured instruction parsing.
+FDA regulations,Regulatory Knowledge,US FDA / GovInfo,https://www.ecfr.gov/,Public Domain,XML,"COMPLETE Parts (170, 172, 182, 184, 189)",Yes (Downloaded complete XML parts),Legally binding rules governing food additives and GRAS substances in the US.
+FSSAI regulations,Regulatory Knowledge,FSSAI,https://www.fssai.gov.in/,Public Access,PDF,COMPLETE Compendium 2021,Yes (Downloaded complete compendium PDF),Central regulation for food additive standards in India.
+Codex GSFA,Regulatory Knowledge,FAO/WHO Codex Alimentarius,https://www.fao.org/fao-who-codexalimentarius/,CC BY-NC-SA 3.0 IGO,JSON,Representative limits,Yes (via GSFA database),International standard governing maximum levels for food additives.
+Food Process Ontology (FoodOn),Process & Manufacturing,FoodOn Consortium,https://foodon.org,CC BY 4.0,OWL (XML),COMPLETE foodon.owl,Yes (Downloaded complete OWL file),"Standardized semantic hierarchy of processes (mixing, baking, heating)."
+Process Guidelines & Datasheets,Process & Manufacturing,Literature & Patents,None (Aggregated),Public Domain / CC0,TXT,25 documents,No (Manually aggregated representative documents),"Unstructured manufacturing parameters (speed, temperature, pressure) and equipment details."

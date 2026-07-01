@@ -1,0 +1,42 @@
+id,canonical_name,description,source_dataset,confidence_score,evidence_reference,version,timestamp,descriptor_type
+711ab1ed-c3e1-5069-b7f0-95f5d9050667,sweet,Odor sensory descriptor,FlavorDB,1.0,6ad42e6b-994f-5311-a46b-63792387b734,1.0,2026-07-01T04:10:31Z,Odor
+40d1dcdd-d119-53c1-9862-c9d4b2facbd3,vanilla,Odor sensory descriptor,FlavorDB,1.0,6ad42e6b-994f-5311-a46b-63792387b734,1.0,2026-07-01T04:10:31Z,Odor
+3cb1b6cf-7c14-5468-b52b-98912a72da4a,creamy,Odor sensory descriptor,FlavorDB,1.0,6ad42e6b-994f-5311-a46b-63792387b734,1.0,2026-07-01T04:10:31Z,Odor
+28b15b54-286a-5c15-bebe-1781fb8f6ee9,floral,Odor sensory descriptor,FlavorDB,1.0,c6aac68e-af0d-5c81-b039-6812019de9c9,1.0,2026-07-01T04:10:31Z,Odor
+7988da55-d496-5ffb-8187-7075c8406f1c,almond,Odor sensory descriptor,FlavorDB,1.0,c6aac68e-af0d-5c81-b039-6812019de9c9,1.0,2026-07-01T04:10:31Z,Odor
+941f520a-d6bb-5309-b977-40cd04315b87,phenolic,Taste sensory descriptor,FlavorDB,1.0,c6aac68e-af0d-5c81-b039-6812019de9c9,1.0,2026-07-01T04:10:31Z,Taste
+f9cd693c-37d2-5a62-a49d-af9072608b9f,smoky,Odor sensory descriptor,FlavorDB,1.0,0a80e53e-ff1e-5d26-9ad6-3524f4a4178f,1.0,2026-07-01T04:10:31Z,Odor
+14e30b3f-8793-54c3-9ade-68ad0039109e,spicy,Odor sensory descriptor,FlavorDB,1.0,0a80e53e-ff1e-5d26-9ad6-3524f4a4178f,1.0,2026-07-01T04:10:31Z,Odor
+56f281c0-b878-51c3-8cc9-2128e201c01c,mint,Odor sensory descriptor,FlavorDB,1.0,c062eedc-3e2c-5aec-9e1d-08fa3d4b9587,1.0,2026-07-01T04:10:31Z,Odor
+75e65761-14b9-5c47-beb4-05ba678ab44e,cool,Odor sensory descriptor,FlavorDB,1.0,c062eedc-3e2c-5aec-9e1d-08fa3d4b9587,1.0,2026-07-01T04:10:31Z,Odor
+a6ecf490-3340-5750-b947-fb3afcfccd12,fresh,Odor sensory descriptor,FlavorDB,1.0,c062eedc-3e2c-5aec-9e1d-08fa3d4b9587,1.0,2026-07-01T04:10:31Z,Odor
+00c70cfd-b917-544f-974b-c2c5206a09f8,cooling,Taste sensory descriptor,FlavorDB,1.0,c062eedc-3e2c-5aec-9e1d-08fa3d4b9587,1.0,2026-07-01T04:10:31Z,Taste
+a06d4f56-425d-59d8-8876-51dc41c4e4ba,peppery,Odor sensory descriptor,FlavorDB,1.0,14f3d104-1e82-5e59-afac-cdca6bf63129,1.0,2026-07-01T04:10:31Z,Odor
+f47713a4-5cb9-523c-ba08-0468f8c7bd56,herbal,Odor sensory descriptor,FlavorDB,1.0,14f3d104-1e82-5e59-afac-cdca6bf63129,1.0,2026-07-01T04:10:31Z,Odor
+d1eb2e54-4d04-5175-8b2a-c089d24f6685,slightly bitter,Taste sensory descriptor,FlavorDB,1.0,14f3d104-1e82-5e59-afac-cdca6bf63129,1.0,2026-07-01T04:10:31Z,Taste
+33d268a9-ab9b-5261-ac54-0e93bfb1bc56,citrus,Odor sensory descriptor,FlavorDB,1.0,eb47262e-b389-5e97-8b31-3aed3f6ca00c,1.0,2026-07-01T04:10:31Z,Odor
+00fa8220-d20c-56aa-b4b3-ae8ae1144ea2,lemon,Odor sensory descriptor,FlavorDB,1.0,eb47262e-b389-5e97-8b31-3aed3f6ca00c,1.0,2026-07-01T04:10:31Z,Odor
+3a7eeabb-c51f-509f-a5bb-d5555b7ea9ca,sour,Taste sensory descriptor,FlavorDB,1.0,9f2f25fd-70d5-5aa2-87fe-3605389c4b60,1.0,2026-07-01T04:10:31Z,Taste
+fec31256-8666-5505-b020-57e9f4fa59a0,cinnamon,Odor sensory descriptor,FlavorDB,1.0,6eb7ab9b-5a71-5a5e-9a95-91e64d88a57a,1.0,2026-07-01T04:10:31Z,Odor
+ed3fbbde-99e7-56e7-891d-e71c6d578f7e,clove,Odor sensory descriptor,FlavorDB,1.0,6300b980-8d7d-5b77-a751-32605dcdb65c,1.0,2026-07-01T04:10:31Z,Odor
+c7639284-533a-5c56-9af4-b35a74e8cf8c,woody,Odor sensory descriptor,FlavorDB,1.0,6300b980-8d7d-5b77-a751-32605dcdb65c,1.0,2026-07-01T04:10:31Z,Odor
+1824d1e8-6ead-5ad0-986e-633dc4049d90,warm,Taste sensory descriptor,FlavorDB,1.0,6300b980-8d7d-5b77-a751-32605dcdb65c,1.0,2026-07-01T04:10:31Z,Taste
+745d1bfa-b02a-5133-a28a-35793b55a271,banana,Odor sensory descriptor,FlavorDB,1.0,ce4a60ea-1c5d-54e4-9321-1f0183c6df3d,1.0,2026-07-01T04:10:31Z,Odor
+46316c18-aaa2-5078-be49-2fb9ef11d311,fruity,Odor sensory descriptor,FlavorDB,1.0,ce4a60ea-1c5d-54e4-9321-1f0183c6df3d,1.0,2026-07-01T04:10:31Z,Odor
+82f956cc-d285-588c-a6e1-2b8d872a56e2,apple,Odor sensory descriptor,FlavorDB,1.0,2eed971e-3124-56b4-8b40-7e08b235dd52,1.0,2026-07-01T04:10:31Z,Odor
+11ab0c7e-d623-5192-b02b-0f09993c75af,pineapple,Taste sensory descriptor,FlavorDB,1.0,2eed971e-3124-56b4-8b40-7e08b235dd52,1.0,2026-07-01T04:10:31Z,Taste
+9cee8ea8-1c28-59b5-8508-d10c270b177e,odorless,Odor sensory descriptor,FlavorDB,1.0,e242735f-577d-5229-93bc-c37dc83f235f,1.0,2026-07-01T04:10:31Z,Odor
+e1ba4958-f0c8-548b-bffe-76663aa1e123,bitter,Taste sensory descriptor,FlavorDB,1.0,e242735f-577d-5229-93bc-c37dc83f235f,1.0,2026-07-01T04:10:31Z,Taste
+65d7a8f1-c12b-5668-88d8-3b12684f3f8e,roasted,Odor sensory descriptor,FlavorDB,1.0,b09843aa-5dde-588f-9da8-eacaeb1bf2d8,1.0,2026-07-01T04:10:31Z,Odor
+d9703bf7-d85d-59ff-8e5e-745d80b4afe1,coffee,Odor sensory descriptor,FlavorDB,1.0,b09843aa-5dde-588f-9da8-eacaeb1bf2d8,1.0,2026-07-01T04:10:31Z,Odor
+96e9a7a9-e79f-51dd-a1c7-01a463ab47ab,sulfurous,Odor sensory descriptor,FlavorDB,1.0,b09843aa-5dde-588f-9da8-eacaeb1bf2d8,1.0,2026-07-01T04:10:31Z,Odor
+ad6c858f-787a-5fd7-af86-9debe4b38924,pungent,Odor sensory descriptor,FlavorDB,1.0,902ddf2e-fec6-53cd-a372-1dfcad1aa86a,1.0,2026-07-01T04:10:31Z,Odor
+c83a25e1-81e2-53bf-b6ad-b197aac380e7,garlic,Odor sensory descriptor,FlavorDB,1.0,902ddf2e-fec6-53cd-a372-1dfcad1aa86a,1.0,2026-07-01T04:10:31Z,Odor
+1512120b-c314-5e01-a8c1-e7ea3c243559,hot,Taste sensory descriptor,FlavorDB,1.0,902ddf2e-fec6-53cd-a372-1dfcad1aa86a,1.0,2026-07-01T04:10:31Z,Taste
+0b11bb4a-3e6b-504e-a7d7-f3eb60877ef6,onion,Odor sensory descriptor,FlavorDB,1.0,22a8fa24-a1de-58a0-bc33-d5db4e85b493,1.0,2026-07-01T04:10:31Z,Odor
+60d74d57-6f04-5d70-b027-4c8f1096cb99,sharp,Taste sensory descriptor,FlavorDB,1.0,22a8fa24-a1de-58a0-bc33-d5db4e85b493,1.0,2026-07-01T04:10:31Z,Taste
+5edde035-3c8b-52f1-85d2-afe0ecf0887f,burning,Taste sensory descriptor,FlavorDB,1.0,dd5c01a2-2769-5358-9028-035e298ab0d0,1.0,2026-07-01T04:10:31Z,Taste
+808dd488-076a-595b-9ead-00c7a2110d4c,very hot,Taste sensory descriptor,FlavorDB,1.0,abadd389-0ee1-5999-b44b-2c2a7ed7dcfe,1.0,2026-07-01T04:10:31Z,Taste
+60d39bc9-9b65-5c2d-b1b0-cb6b39d88124,rose,Odor sensory descriptor,FlavorDB,1.0,a23ffe39-4d95-54f5-901d-98e095ccee90,1.0,2026-07-01T04:10:31Z,Odor
+edee9b60-7476-5c32-9802-a1209dfe79db,thyme,Odor sensory descriptor,FlavorDB,1.0,b0cd5f3d-38ab-599a-9a04-b5675129ff4c,1.0,2026-07-01T04:10:31Z,Odor
+0ca957ab-96d9-5011-86cd-97d06acb976c,medicinal,Odor sensory descriptor,FlavorDB,1.0,b0cd5f3d-38ab-599a-9a04-b5675129ff4c,1.0,2026-07-01T04:10:31Z,Odor

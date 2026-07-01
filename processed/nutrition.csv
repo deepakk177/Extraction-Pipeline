@@ -1,0 +1,11 @@
+id,canonical_name,description,source_dataset,confidence_score,evidence_reference,version,timestamp,nutrient_id,value,unit
+ec20f407-3cd3-5ba8-bd5f-54759a5d1c2b,Energy,Nutrient component: Energy,USDA FoodData Central,1.0,896ef8ec-360c-5f58-9aa8-cd46f076122b,1.0,2026-07-01T04:10:31Z,1008,360.0,kcal
+13ef362f-2442-5d43-9a57-ae9b24c227b1,Protein,Nutrient component: Protein,USDA FoodData Central,1.0,896ef8ec-360c-5f58-9aa8-cd46f076122b,1.0,2026-07-01T04:10:31Z,1003,82.5,g
+bc6f0dc2-8950-5249-9fd9-33cdeb930d25,Total lipid (fat),Nutrient component: Total lipid (fat),USDA FoodData Central,1.0,896ef8ec-360c-5f58-9aa8-cd46f076122b,1.0,2026-07-01T04:10:31Z,1004,5.9,g
+12c6c396-b34f-5343-ad42-d909cef63235,"Carbohydrate, by difference","Nutrient component: Carbohydrate, by difference",USDA FoodData Central,1.0,896ef8ec-360c-5f58-9aa8-cd46f076122b,1.0,2026-07-01T04:10:31Z,1005,5.6,g
+f737faf3-c477-5d32-bc99-1a4bde2d2bcd,"Calcium, Ca","Nutrient component: Calcium, Ca",USDA FoodData Central,1.0,896ef8ec-360c-5f58-9aa8-cd46f076122b,1.0,2026-07-01T04:10:31Z,1087,47.0,mg
+918603cc-7bba-5ea8-ba13-1ff24a35862e,"Iron, Fe","Nutrient component: Iron, Fe",USDA FoodData Central,1.0,896ef8ec-360c-5f58-9aa8-cd46f076122b,1.0,2026-07-01T04:10:31Z,1089,9.3,mg
+59de3247-0fe0-52e4-8cf9-e92360ee2e0d,"Sodium, Na","Nutrient component: Sodium, Na",USDA FoodData Central,1.0,896ef8ec-360c-5f58-9aa8-cd46f076122b,1.0,2026-07-01T04:10:31Z,1093,700.0,mg
+2c05fbb8-04b0-5255-b2e3-07e3efbc86db,Energy-kcal,Nutritional fact per 100g from OpenFoodFacts,OpenFoodFacts,1.0,b15f198a-f5fe-5b90-a463-0a39be116181,1.0,2026-07-01T04:10:31Z,energy-kcal_100g,539.0,g
+543d44ca-4f94-52b6-af8f-26cacc8c159e,Carbohydrates,Nutritional fact per 100g from OpenFoodFacts,OpenFoodFacts,1.0,b15f198a-f5fe-5b90-a463-0a39be116181,1.0,2026-07-01T04:10:31Z,carbohydrates_100g,57.5,g
+563ff98f-36cc-5b4c-a5da-bf5910c920ed,Fat,Nutritional fact per 100g from OpenFoodFacts,OpenFoodFacts,1.0,b15f198a-f5fe-5b90-a463-0a39be116181,1.0,2026-07-01T04:10:31Z,fat_100g,30.9,g

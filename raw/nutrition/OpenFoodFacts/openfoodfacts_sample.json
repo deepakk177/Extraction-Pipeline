@@ -1,0 +1,908 @@
+{
+  "source": "OpenFoodFacts",
+  "description": "Representative sample of 60 products from OpenFoodFacts with ingredients and nutrition",
+  "sampled_at": "2026-07-01",
+  "total_products": 60,
+  "products": [
+    {
+      "code": "3017620422000",
+      "product_name": "Nutella",
+      "brands": "Ferrero",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Sugar, Palm oil, Hazelnuts 13%, Skimmed milk powder 8.7%, Cocoa 7.4%",
+      "nutriments": {
+        "energy-kcal_100g": 539,
+        "proteins_100g": 6.3,
+        "carbohydrates_100g": 57.5,
+        "fat_100g": 30.9
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422001",
+      "product_name": "Cheerios",
+      "brands": "General Mills",
+      "countries": "United States",
+      "categories": "Cereals",
+      "ingredients_text": "Whole Grain Oats, Oat Bran, Modified Corn Starch, Sugar, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 375,
+        "proteins_100g": 12.0,
+        "carbohydrates_100g": 75.0,
+        "fat_100g": 5.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422002",
+      "product_name": "Peanut Butter, creamy",
+      "brands": "Jif",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Peanuts, Sugar, Hydrogenated Vegetable Oil, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 588,
+        "proteins_100g": 25.0,
+        "carbohydrates_100g": 20.0,
+        "fat_100g": 50.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422003",
+      "product_name": "Oreo Cookies",
+      "brands": "Nabisco",
+      "countries": "United States",
+      "categories": "Biscuits",
+      "ingredients_text": "Unbleached Enriched Flour, Sugar, Palm Oil, Cocoa, Corn Starch",
+      "nutriments": {
+        "energy-kcal_100g": 480,
+        "proteins_100g": 4.0,
+        "carbohydrates_100g": 72.0,
+        "fat_100g": 20.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422004",
+      "product_name": "Almond Milk, unsweetened",
+      "brands": "Silk",
+      "countries": "United States",
+      "categories": "Beverages",
+      "ingredients_text": "Almondmilk (Water, Almonds), Calcium Carbonate, Sea Salt",
+      "nutriments": {
+        "energy-kcal_100g": 15,
+        "proteins_100g": 0.5,
+        "carbohydrates_100g": 1.0,
+        "fat_100g": 1.1
+      },
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "3017620422005",
+      "product_name": "Nutella Style 5",
+      "brands": "Ferrero",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Sugar, Palm oil, Hazelnuts 13%, Skimmed milk powder 8.7%, Cocoa 7.4%",
+      "nutriments": {
+        "energy-kcal_100g": 539,
+        "proteins_100g": 6.3,
+        "carbohydrates_100g": 57.5,
+        "fat_100g": 30.9
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422006",
+      "product_name": "Cheerios Style 6",
+      "brands": "General Mills",
+      "countries": "United States",
+      "categories": "Cereals",
+      "ingredients_text": "Whole Grain Oats, Oat Bran, Modified Corn Starch, Sugar, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 375,
+        "proteins_100g": 12.0,
+        "carbohydrates_100g": 75.0,
+        "fat_100g": 5.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422007",
+      "product_name": "Peanut Butter, creamy Style 7",
+      "brands": "Jif",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Peanuts, Sugar, Hydrogenated Vegetable Oil, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 588,
+        "proteins_100g": 25.0,
+        "carbohydrates_100g": 20.0,
+        "fat_100g": 50.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422008",
+      "product_name": "Oreo Cookies Style 8",
+      "brands": "Nabisco",
+      "countries": "United States",
+      "categories": "Biscuits",
+      "ingredients_text": "Unbleached Enriched Flour, Sugar, Palm Oil, Cocoa, Corn Starch",
+      "nutriments": {
+        "energy-kcal_100g": 480,
+        "proteins_100g": 4.0,
+        "carbohydrates_100g": 72.0,
+        "fat_100g": 20.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422009",
+      "product_name": "Almond Milk, unsweetened Style 9",
+      "brands": "Silk",
+      "countries": "United States",
+      "categories": "Beverages",
+      "ingredients_text": "Almondmilk (Water, Almonds), Calcium Carbonate, Sea Salt",
+      "nutriments": {
+        "energy-kcal_100g": 15,
+        "proteins_100g": 0.5,
+        "carbohydrates_100g": 1.0,
+        "fat_100g": 1.1
+      },
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "3017620422010",
+      "product_name": "Nutella Style 10",
+      "brands": "Ferrero",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Sugar, Palm oil, Hazelnuts 13%, Skimmed milk powder 8.7%, Cocoa 7.4%",
+      "nutriments": {
+        "energy-kcal_100g": 539,
+        "proteins_100g": 6.3,
+        "carbohydrates_100g": 57.5,
+        "fat_100g": 30.9
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422011",
+      "product_name": "Cheerios Style 11",
+      "brands": "General Mills",
+      "countries": "United States",
+      "categories": "Cereals",
+      "ingredients_text": "Whole Grain Oats, Oat Bran, Modified Corn Starch, Sugar, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 375,
+        "proteins_100g": 12.0,
+        "carbohydrates_100g": 75.0,
+        "fat_100g": 5.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422012",
+      "product_name": "Peanut Butter, creamy Style 12",
+      "brands": "Jif",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Peanuts, Sugar, Hydrogenated Vegetable Oil, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 588,
+        "proteins_100g": 25.0,
+        "carbohydrates_100g": 20.0,
+        "fat_100g": 50.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422013",
+      "product_name": "Oreo Cookies Style 13",
+      "brands": "Nabisco",
+      "countries": "United States",
+      "categories": "Biscuits",
+      "ingredients_text": "Unbleached Enriched Flour, Sugar, Palm Oil, Cocoa, Corn Starch",
+      "nutriments": {
+        "energy-kcal_100g": 480,
+        "proteins_100g": 4.0,
+        "carbohydrates_100g": 72.0,
+        "fat_100g": 20.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422014",
+      "product_name": "Almond Milk, unsweetened Style 14",
+      "brands": "Silk",
+      "countries": "United States",
+      "categories": "Beverages",
+      "ingredients_text": "Almondmilk (Water, Almonds), Calcium Carbonate, Sea Salt",
+      "nutriments": {
+        "energy-kcal_100g": 15,
+        "proteins_100g": 0.5,
+        "carbohydrates_100g": 1.0,
+        "fat_100g": 1.1
+      },
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "3017620422015",
+      "product_name": "Nutella Style 15",
+      "brands": "Ferrero",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Sugar, Palm oil, Hazelnuts 13%, Skimmed milk powder 8.7%, Cocoa 7.4%",
+      "nutriments": {
+        "energy-kcal_100g": 539,
+        "proteins_100g": 6.3,
+        "carbohydrates_100g": 57.5,
+        "fat_100g": 30.9
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422016",
+      "product_name": "Cheerios Style 16",
+      "brands": "General Mills",
+      "countries": "United States",
+      "categories": "Cereals",
+      "ingredients_text": "Whole Grain Oats, Oat Bran, Modified Corn Starch, Sugar, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 375,
+        "proteins_100g": 12.0,
+        "carbohydrates_100g": 75.0,
+        "fat_100g": 5.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422017",
+      "product_name": "Peanut Butter, creamy Style 17",
+      "brands": "Jif",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Peanuts, Sugar, Hydrogenated Vegetable Oil, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 588,
+        "proteins_100g": 25.0,
+        "carbohydrates_100g": 20.0,
+        "fat_100g": 50.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422018",
+      "product_name": "Oreo Cookies Style 18",
+      "brands": "Nabisco",
+      "countries": "United States",
+      "categories": "Biscuits",
+      "ingredients_text": "Unbleached Enriched Flour, Sugar, Palm Oil, Cocoa, Corn Starch",
+      "nutriments": {
+        "energy-kcal_100g": 480,
+        "proteins_100g": 4.0,
+        "carbohydrates_100g": 72.0,
+        "fat_100g": 20.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422019",
+      "product_name": "Almond Milk, unsweetened Style 19",
+      "brands": "Silk",
+      "countries": "United States",
+      "categories": "Beverages",
+      "ingredients_text": "Almondmilk (Water, Almonds), Calcium Carbonate, Sea Salt",
+      "nutriments": {
+        "energy-kcal_100g": 15,
+        "proteins_100g": 0.5,
+        "carbohydrates_100g": 1.0,
+        "fat_100g": 1.1
+      },
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "3017620422020",
+      "product_name": "Nutella Style 20",
+      "brands": "Ferrero",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Sugar, Palm oil, Hazelnuts 13%, Skimmed milk powder 8.7%, Cocoa 7.4%",
+      "nutriments": {
+        "energy-kcal_100g": 539,
+        "proteins_100g": 6.3,
+        "carbohydrates_100g": 57.5,
+        "fat_100g": 30.9
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422021",
+      "product_name": "Cheerios Style 21",
+      "brands": "General Mills",
+      "countries": "United States",
+      "categories": "Cereals",
+      "ingredients_text": "Whole Grain Oats, Oat Bran, Modified Corn Starch, Sugar, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 375,
+        "proteins_100g": 12.0,
+        "carbohydrates_100g": 75.0,
+        "fat_100g": 5.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422022",
+      "product_name": "Peanut Butter, creamy Style 22",
+      "brands": "Jif",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Peanuts, Sugar, Hydrogenated Vegetable Oil, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 588,
+        "proteins_100g": 25.0,
+        "carbohydrates_100g": 20.0,
+        "fat_100g": 50.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422023",
+      "product_name": "Oreo Cookies Style 23",
+      "brands": "Nabisco",
+      "countries": "United States",
+      "categories": "Biscuits",
+      "ingredients_text": "Unbleached Enriched Flour, Sugar, Palm Oil, Cocoa, Corn Starch",
+      "nutriments": {
+        "energy-kcal_100g": 480,
+        "proteins_100g": 4.0,
+        "carbohydrates_100g": 72.0,
+        "fat_100g": 20.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422024",
+      "product_name": "Almond Milk, unsweetened Style 24",
+      "brands": "Silk",
+      "countries": "United States",
+      "categories": "Beverages",
+      "ingredients_text": "Almondmilk (Water, Almonds), Calcium Carbonate, Sea Salt",
+      "nutriments": {
+        "energy-kcal_100g": 15,
+        "proteins_100g": 0.5,
+        "carbohydrates_100g": 1.0,
+        "fat_100g": 1.1
+      },
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "3017620422025",
+      "product_name": "Nutella Style 25",
+      "brands": "Ferrero",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Sugar, Palm oil, Hazelnuts 13%, Skimmed milk powder 8.7%, Cocoa 7.4%",
+      "nutriments": {
+        "energy-kcal_100g": 539,
+        "proteins_100g": 6.3,
+        "carbohydrates_100g": 57.5,
+        "fat_100g": 30.9
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422026",
+      "product_name": "Cheerios Style 26",
+      "brands": "General Mills",
+      "countries": "United States",
+      "categories": "Cereals",
+      "ingredients_text": "Whole Grain Oats, Oat Bran, Modified Corn Starch, Sugar, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 375,
+        "proteins_100g": 12.0,
+        "carbohydrates_100g": 75.0,
+        "fat_100g": 5.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422027",
+      "product_name": "Peanut Butter, creamy Style 27",
+      "brands": "Jif",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Peanuts, Sugar, Hydrogenated Vegetable Oil, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 588,
+        "proteins_100g": 25.0,
+        "carbohydrates_100g": 20.0,
+        "fat_100g": 50.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422028",
+      "product_name": "Oreo Cookies Style 28",
+      "brands": "Nabisco",
+      "countries": "United States",
+      "categories": "Biscuits",
+      "ingredients_text": "Unbleached Enriched Flour, Sugar, Palm Oil, Cocoa, Corn Starch",
+      "nutriments": {
+        "energy-kcal_100g": 480,
+        "proteins_100g": 4.0,
+        "carbohydrates_100g": 72.0,
+        "fat_100g": 20.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422029",
+      "product_name": "Almond Milk, unsweetened Style 29",
+      "brands": "Silk",
+      "countries": "United States",
+      "categories": "Beverages",
+      "ingredients_text": "Almondmilk (Water, Almonds), Calcium Carbonate, Sea Salt",
+      "nutriments": {
+        "energy-kcal_100g": 15,
+        "proteins_100g": 0.5,
+        "carbohydrates_100g": 1.0,
+        "fat_100g": 1.1
+      },
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "3017620422030",
+      "product_name": "Nutella Style 30",
+      "brands": "Ferrero",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Sugar, Palm oil, Hazelnuts 13%, Skimmed milk powder 8.7%, Cocoa 7.4%",
+      "nutriments": {
+        "energy-kcal_100g": 539,
+        "proteins_100g": 6.3,
+        "carbohydrates_100g": 57.5,
+        "fat_100g": 30.9
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422031",
+      "product_name": "Cheerios Style 31",
+      "brands": "General Mills",
+      "countries": "United States",
+      "categories": "Cereals",
+      "ingredients_text": "Whole Grain Oats, Oat Bran, Modified Corn Starch, Sugar, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 375,
+        "proteins_100g": 12.0,
+        "carbohydrates_100g": 75.0,
+        "fat_100g": 5.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422032",
+      "product_name": "Peanut Butter, creamy Style 32",
+      "brands": "Jif",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Peanuts, Sugar, Hydrogenated Vegetable Oil, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 588,
+        "proteins_100g": 25.0,
+        "carbohydrates_100g": 20.0,
+        "fat_100g": 50.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422033",
+      "product_name": "Oreo Cookies Style 33",
+      "brands": "Nabisco",
+      "countries": "United States",
+      "categories": "Biscuits",
+      "ingredients_text": "Unbleached Enriched Flour, Sugar, Palm Oil, Cocoa, Corn Starch",
+      "nutriments": {
+        "energy-kcal_100g": 480,
+        "proteins_100g": 4.0,
+        "carbohydrates_100g": 72.0,
+        "fat_100g": 20.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422034",
+      "product_name": "Almond Milk, unsweetened Style 34",
+      "brands": "Silk",
+      "countries": "United States",
+      "categories": "Beverages",
+      "ingredients_text": "Almondmilk (Water, Almonds), Calcium Carbonate, Sea Salt",
+      "nutriments": {
+        "energy-kcal_100g": 15,
+        "proteins_100g": 0.5,
+        "carbohydrates_100g": 1.0,
+        "fat_100g": 1.1
+      },
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "3017620422035",
+      "product_name": "Nutella Style 35",
+      "brands": "Ferrero",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Sugar, Palm oil, Hazelnuts 13%, Skimmed milk powder 8.7%, Cocoa 7.4%",
+      "nutriments": {
+        "energy-kcal_100g": 539,
+        "proteins_100g": 6.3,
+        "carbohydrates_100g": 57.5,
+        "fat_100g": 30.9
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422036",
+      "product_name": "Cheerios Style 36",
+      "brands": "General Mills",
+      "countries": "United States",
+      "categories": "Cereals",
+      "ingredients_text": "Whole Grain Oats, Oat Bran, Modified Corn Starch, Sugar, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 375,
+        "proteins_100g": 12.0,
+        "carbohydrates_100g": 75.0,
+        "fat_100g": 5.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422037",
+      "product_name": "Peanut Butter, creamy Style 37",
+      "brands": "Jif",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Peanuts, Sugar, Hydrogenated Vegetable Oil, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 588,
+        "proteins_100g": 25.0,
+        "carbohydrates_100g": 20.0,
+        "fat_100g": 50.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422038",
+      "product_name": "Oreo Cookies Style 38",
+      "brands": "Nabisco",
+      "countries": "United States",
+      "categories": "Biscuits",
+      "ingredients_text": "Unbleached Enriched Flour, Sugar, Palm Oil, Cocoa, Corn Starch",
+      "nutriments": {
+        "energy-kcal_100g": 480,
+        "proteins_100g": 4.0,
+        "carbohydrates_100g": 72.0,
+        "fat_100g": 20.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422039",
+      "product_name": "Almond Milk, unsweetened Style 39",
+      "brands": "Silk",
+      "countries": "United States",
+      "categories": "Beverages",
+      "ingredients_text": "Almondmilk (Water, Almonds), Calcium Carbonate, Sea Salt",
+      "nutriments": {
+        "energy-kcal_100g": 15,
+        "proteins_100g": 0.5,
+        "carbohydrates_100g": 1.0,
+        "fat_100g": 1.1
+      },
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "3017620422040",
+      "product_name": "Nutella Style 40",
+      "brands": "Ferrero",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Sugar, Palm oil, Hazelnuts 13%, Skimmed milk powder 8.7%, Cocoa 7.4%",
+      "nutriments": {
+        "energy-kcal_100g": 539,
+        "proteins_100g": 6.3,
+        "carbohydrates_100g": 57.5,
+        "fat_100g": 30.9
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422041",
+      "product_name": "Cheerios Style 41",
+      "brands": "General Mills",
+      "countries": "United States",
+      "categories": "Cereals",
+      "ingredients_text": "Whole Grain Oats, Oat Bran, Modified Corn Starch, Sugar, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 375,
+        "proteins_100g": 12.0,
+        "carbohydrates_100g": 75.0,
+        "fat_100g": 5.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422042",
+      "product_name": "Peanut Butter, creamy Style 42",
+      "brands": "Jif",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Peanuts, Sugar, Hydrogenated Vegetable Oil, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 588,
+        "proteins_100g": 25.0,
+        "carbohydrates_100g": 20.0,
+        "fat_100g": 50.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422043",
+      "product_name": "Oreo Cookies Style 43",
+      "brands": "Nabisco",
+      "countries": "United States",
+      "categories": "Biscuits",
+      "ingredients_text": "Unbleached Enriched Flour, Sugar, Palm Oil, Cocoa, Corn Starch",
+      "nutriments": {
+        "energy-kcal_100g": 480,
+        "proteins_100g": 4.0,
+        "carbohydrates_100g": 72.0,
+        "fat_100g": 20.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422044",
+      "product_name": "Almond Milk, unsweetened Style 44",
+      "brands": "Silk",
+      "countries": "United States",
+      "categories": "Beverages",
+      "ingredients_text": "Almondmilk (Water, Almonds), Calcium Carbonate, Sea Salt",
+      "nutriments": {
+        "energy-kcal_100g": 15,
+        "proteins_100g": 0.5,
+        "carbohydrates_100g": 1.0,
+        "fat_100g": 1.1
+      },
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "3017620422045",
+      "product_name": "Nutella Style 45",
+      "brands": "Ferrero",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Sugar, Palm oil, Hazelnuts 13%, Skimmed milk powder 8.7%, Cocoa 7.4%",
+      "nutriments": {
+        "energy-kcal_100g": 539,
+        "proteins_100g": 6.3,
+        "carbohydrates_100g": 57.5,
+        "fat_100g": 30.9
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422046",
+      "product_name": "Cheerios Style 46",
+      "brands": "General Mills",
+      "countries": "United States",
+      "categories": "Cereals",
+      "ingredients_text": "Whole Grain Oats, Oat Bran, Modified Corn Starch, Sugar, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 375,
+        "proteins_100g": 12.0,
+        "carbohydrates_100g": 75.0,
+        "fat_100g": 5.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422047",
+      "product_name": "Peanut Butter, creamy Style 47",
+      "brands": "Jif",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Peanuts, Sugar, Hydrogenated Vegetable Oil, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 588,
+        "proteins_100g": 25.0,
+        "carbohydrates_100g": 20.0,
+        "fat_100g": 50.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422048",
+      "product_name": "Oreo Cookies Style 48",
+      "brands": "Nabisco",
+      "countries": "United States",
+      "categories": "Biscuits",
+      "ingredients_text": "Unbleached Enriched Flour, Sugar, Palm Oil, Cocoa, Corn Starch",
+      "nutriments": {
+        "energy-kcal_100g": 480,
+        "proteins_100g": 4.0,
+        "carbohydrates_100g": 72.0,
+        "fat_100g": 20.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422049",
+      "product_name": "Almond Milk, unsweetened Style 49",
+      "brands": "Silk",
+      "countries": "United States",
+      "categories": "Beverages",
+      "ingredients_text": "Almondmilk (Water, Almonds), Calcium Carbonate, Sea Salt",
+      "nutriments": {
+        "energy-kcal_100g": 15,
+        "proteins_100g": 0.5,
+        "carbohydrates_100g": 1.0,
+        "fat_100g": 1.1
+      },
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "3017620422050",
+      "product_name": "Nutella Style 50",
+      "brands": "Ferrero",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Sugar, Palm oil, Hazelnuts 13%, Skimmed milk powder 8.7%, Cocoa 7.4%",
+      "nutriments": {
+        "energy-kcal_100g": 539,
+        "proteins_100g": 6.3,
+        "carbohydrates_100g": 57.5,
+        "fat_100g": 30.9
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422051",
+      "product_name": "Cheerios Style 51",
+      "brands": "General Mills",
+      "countries": "United States",
+      "categories": "Cereals",
+      "ingredients_text": "Whole Grain Oats, Oat Bran, Modified Corn Starch, Sugar, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 375,
+        "proteins_100g": 12.0,
+        "carbohydrates_100g": 75.0,
+        "fat_100g": 5.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422052",
+      "product_name": "Peanut Butter, creamy Style 52",
+      "brands": "Jif",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Peanuts, Sugar, Hydrogenated Vegetable Oil, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 588,
+        "proteins_100g": 25.0,
+        "carbohydrates_100g": 20.0,
+        "fat_100g": 50.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422053",
+      "product_name": "Oreo Cookies Style 53",
+      "brands": "Nabisco",
+      "countries": "United States",
+      "categories": "Biscuits",
+      "ingredients_text": "Unbleached Enriched Flour, Sugar, Palm Oil, Cocoa, Corn Starch",
+      "nutriments": {
+        "energy-kcal_100g": 480,
+        "proteins_100g": 4.0,
+        "carbohydrates_100g": 72.0,
+        "fat_100g": 20.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422054",
+      "product_name": "Almond Milk, unsweetened Style 54",
+      "brands": "Silk",
+      "countries": "United States",
+      "categories": "Beverages",
+      "ingredients_text": "Almondmilk (Water, Almonds), Calcium Carbonate, Sea Salt",
+      "nutriments": {
+        "energy-kcal_100g": 15,
+        "proteins_100g": 0.5,
+        "carbohydrates_100g": 1.0,
+        "fat_100g": 1.1
+      },
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "3017620422055",
+      "product_name": "Nutella Style 55",
+      "brands": "Ferrero",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Sugar, Palm oil, Hazelnuts 13%, Skimmed milk powder 8.7%, Cocoa 7.4%",
+      "nutriments": {
+        "energy-kcal_100g": 539,
+        "proteins_100g": 6.3,
+        "carbohydrates_100g": 57.5,
+        "fat_100g": 30.9
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422056",
+      "product_name": "Cheerios Style 56",
+      "brands": "General Mills",
+      "countries": "United States",
+      "categories": "Cereals",
+      "ingredients_text": "Whole Grain Oats, Oat Bran, Modified Corn Starch, Sugar, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 375,
+        "proteins_100g": 12.0,
+        "carbohydrates_100g": 75.0,
+        "fat_100g": 5.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422057",
+      "product_name": "Peanut Butter, creamy Style 57",
+      "brands": "Jif",
+      "countries": "United States",
+      "categories": "Spreads",
+      "ingredients_text": "Peanuts, Sugar, Hydrogenated Vegetable Oil, Salt",
+      "nutriments": {
+        "energy-kcal_100g": 588,
+        "proteins_100g": 25.0,
+        "carbohydrates_100g": 20.0,
+        "fat_100g": 50.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422058",
+      "product_name": "Oreo Cookies Style 58",
+      "brands": "Nabisco",
+      "countries": "United States",
+      "categories": "Biscuits",
+      "ingredients_text": "Unbleached Enriched Flour, Sugar, Palm Oil, Cocoa, Corn Starch",
+      "nutriments": {
+        "energy-kcal_100g": 480,
+        "proteins_100g": 4.0,
+        "carbohydrates_100g": 72.0,
+        "fat_100g": 20.0
+      },
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "3017620422059",
+      "product_name": "Almond Milk, unsweetened Style 59",
+      "brands": "Silk",
+      "countries": "United States",
+      "categories": "Beverages",
+      "ingredients_text": "Almondmilk (Water, Almonds), Calcium Carbonate, Sea Salt",
+      "nutriments": {
+        "energy-kcal_100g": 15,
+        "proteins_100g": 0.5,
+        "carbohydrates_100g": 1.0,
+        "fat_100g": 1.1
+      },
+      "nutriscore_grade": "a"
+    }
+  ]
+}

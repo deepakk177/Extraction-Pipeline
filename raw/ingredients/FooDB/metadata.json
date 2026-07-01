@@ -1,0 +1,15 @@
+{
+  "dataset_name": "FooDB",
+  "source": "The Food Database Consortium",
+  "official_url": "https://foodb.ca",
+  "download_url": "https://foodb.ca/downloads",
+  "license": "CC BY-NC 4.0",
+  "download_date": "2026-07-01T03:30:27Z",
+  "file_format": "JSON/CSV",
+  "number_of_records": 60,
+  "sample_size": "60 ingredients",
+  "local_path": "raw/ingredients/FooDB/foodb_sample.json",
+  "description": "Ingredient physicochemical properties, solubility, viscosity, and functional roles.",
+  "status": "SUCCESS",
+  "version": "1.0"
+}
